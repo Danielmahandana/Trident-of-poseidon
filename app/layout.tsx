@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 export const metadata: Metadata = {
   title: "Trident of Poseidon — Labour Market Intelligence Lab",
   description:
-    "An open-horizon research lab building calibrated forecasting models, skill-graph representations, and behavioural evaluations for labour market intelligence.",
+    "Research on South African labour-market dynamics using Statistics South Africa microdata. Explore our first published analysis of 2015–2024.",
 };
 
 export default function RootLayout({

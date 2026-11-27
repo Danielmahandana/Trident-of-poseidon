@@ -1,0 +1,33 @@
+{
+  "generated_from": "merged_output",
+  "files": [
+    {
+      "file": "research_analysis.json",
+      "role": "narrative_and_kpis"
+    },
+    {
+      "file": "01_national_trends.json",
+      "role": "chart_data"
+    },
+    {
+      "file": "02_provincial_comparison.json",
+      "role": "chart_data"
+    },
+    {
+      "file": "03_youth_neet_trends.json",
+      "role": "chart_data"
+    },
+    {
+      "file": "04_education_trends.json",
+      "role": "chart_data"
+    },
+    {
+      "file": "05_geotype_trends.json",
+      "role": "chart_data"
+    },
+    {
+      "file": "06_agegroup_trends.json",
+      "role": "chart_data"
+    }
+  ]
+}

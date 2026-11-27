@@ -1,73 +1,105 @@
 import React from "react";
+import Link from "next/link";
+import dataIndex from "@/web_data/index.json";
+import analysis from "@/web_data/research_analysis.json";
 import { ResearchInstrumentMotif } from "@/components/ScientificMotifs";
 
 export const metadata = {
   title: "04 Data — Labour Market Intelligence Lab",
   description:
-    "Data catalogue, labour market indicators, historical observations, and source provenance.",
+    "Data catalogue, Stats SA LMDSA / QLFS microdata manifest, and provenance documentation.",
 };
-
-const DATASETS = [
-  {
-    id: "DATA-v4.2",
-    name: "Longitudinal Vacancy & Wage Corpus",
-    records: "14.8M observations",
-    provenance: "Deduplicated regional portals, NQF/EQF normalised, watermarked",
-  },
-  {
-    id: "DATA-SKILL-18K",
-    name: "Occupational Task-Bundle Graph",
-    records: "18,400 task primitives",
-    provenance: "Mapped to OFO & ISCO-08 with quarterly task-drift updates",
-  },
-  {
-    id: "DATA-SHOCK-312",
-    name: "Held-Out Regional Labour Shocks",
-    records: "312 evaluation events",
-    provenance: "Post-cutoff realised vacancy and wage releases for strict scoring",
-  },
-];
 
 export default function DataPage() {
   return (
-    <div className="bg-[#F5F2EA] text-[#171717] pt-28 pb-24">
+    <div className="bg-[#F5F2EA] text-[#171717] pt-28 pb-28">
       <div className="max-w-6xl mx-auto px-6 sm:px-10">
-        <p className="font-mono text-xs tracking-[0.18em] uppercase text-[#5E7361] mb-3">
-          04 / DATA
-        </p>
-        <h1 className="font-serif text-4xl sm:text-6xl tracking-tight max-w-3xl mb-6">
-          Data catalogue, provenance &amp; labour indicators.
-        </h1>
-        <p className="text-base text-[#6E6D66] max-w-2xl leading-relaxed mb-12">
-          Every dataset used in our models carries explicit temporal
-          watermarking, schema versioning, and source documentation to prevent
-          evaluation leakage.
-        </p>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          {/* Sticky Left TOC */}
+          <aside className="hidden lg:block lg:col-span-3 sticky top-28">
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6E6D66] mb-5">
+              DATA · CONTENTS
+            </p>
+            <nav className="space-y-3 text-sm text-[#6E6D66]">
+              <a href="#overview" className="block hover:text-[#171717]">
+                Overview &amp; Provenance
+              </a>
+              <a href="#manifest" className="block hover:text-[#171717]">
+                Dataset Manifest ({dataIndex.files.length})
+              </a>
+              <a href="#caveats" className="block hover:text-[#171717]">
+                Microdata Caveats
+              </a>
+            </nav>
+          </aside>
 
-        <div className="py-6 border-y border-[#171717]/12 mb-14">
-          <ResearchInstrumentMotif className="w-full h-40" />
-        </div>
+          {/* Main Editorial Column */}
+          <article className="lg:col-span-9 max-w-[740px]">
+            <header id="overview" className="scroll-mt-28 mb-12">
+              <p className="font-mono text-xs tracking-[0.18em] uppercase text-[#5E7361] mb-4">
+                04 / RESEARCH DATA · {analysis.metadata.coverage}
+              </p>
+              <h1 className="font-serif text-4xl sm:text-5xl tracking-tight leading-[1.08] text-[#171717] mb-5">
+                Data catalogue, provenance &amp; microdata manifest.
+              </h1>
+              <p className="text-base text-[#6E6D66] leading-relaxed">
+                {analysis.metadata.source}. Generated from{" "}
+                <code className="font-mono text-xs text-[#171717]">
+                  {dataIndex.generated_from}
+                </code>{" "}
+                and versioned directly inside{" "}
+                <code className="font-mono text-xs text-[#171717]">
+                  web_data/
+                </code>
+                .
+              </p>
+            </header>
 
-        <div className="divide-y divide-[#171717]/12 border-b border-[#171717]/12">
-          {DATASETS.map((d) => (
-            <div
-              key={d.id}
-              className="py-7 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline"
-            >
-              <span className="md:col-span-2 font-mono text-xs text-[#5E7361]">
-                {d.id}
-              </span>
-              <div className="md:col-span-7">
-                <h2 className="font-serif text-2xl text-[#171717] mb-1">
-                  {d.name}
-                </h2>
-                <p className="text-sm text-[#6E6D66]">{d.provenance}</p>
-              </div>
-              <span className="md:col-span-3 md:text-right font-mono text-xs text-[#171717]">
-                {d.records}
-              </span>
+            <div className="py-5 border-y border-[#171717]/12 mb-14">
+              <ResearchInstrumentMotif className="w-full h-40" />
             </div>
-          ))}
+
+            <section id="manifest" className="scroll-mt-28 mb-16">
+              <h2 className="font-serif text-2xl sm:text-3xl text-[#171717] mb-6">
+                Dataset Manifest
+              </h2>
+              <div className="divide-y divide-[#171717]/12 border-y border-[#171717]/12">
+                {dataIndex.files.map((item, idx) => (
+                  <div
+                    key={item.file}
+                    className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 items-baseline text-sm"
+                  >
+                    <span className="sm:col-span-1 font-mono text-xs text-[#5E7361]">
+                      0{idx + 1}
+                    </span>
+                    <span className="sm:col-span-7 font-mono text-xs sm:text-sm text-[#171717]">
+                      web_data/{item.file}
+                    </span>
+                    <span className="sm:col-span-4 sm:text-right font-mono text-xs text-[#6E6D66]">
+                      {item.role}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <section id="caveats" className="scroll-mt-28">
+              <h2 className="font-serif text-2xl sm:text-3xl text-[#171717] mb-4">
+                Data Quality &amp; Caveats
+              </h2>
+              <ul className="space-y-3 text-sm sm:text-base text-[#4B4A45] list-disc pl-5 mb-10 leading-relaxed">
+                {analysis.metadata.methodology.caveats.map((c, i) => (
+                  <li key={i}>{c}</li>
+                ))}
+              </ul>
+              <Link
+                href="/methods"
+                className="font-mono text-xs uppercase tracking-wider text-[#5E7361] hover:underline"
+              >
+                Read Statistical Methods &amp; Formulas →
+              </Link>
+            </section>
+          </article>
         </div>
       </div>
     </div>

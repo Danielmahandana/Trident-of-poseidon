@@ -18,25 +18,17 @@ export function SiteFooter() {
       <div className="relative z-10 max-w-6xl mx-auto px-6 sm:px-10">
         <div className="max-w-xl mb-16">
           <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#89978A] mb-3">
-            RESEARCH NOTES &amp; RELEASES
+            FIRST RESEARCH RELEASE
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl tracking-tight text-[#F5F2EA] mb-4">
-            Receive working papers, benchmark releases, and observatory notes.
+            A decade of South African labour-market evidence.
           </h2>
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 max-w-md mt-6">
-            <input
-              type="email"
-              placeholder="researcher@institution.org"
-              aria-label="Email address for research notes"
-              className="w-full sm:flex-1 bg-transparent border-b border-[#F5F2EA]/30 text-[#F5F2EA] placeholder:text-[#A4A39A] px-1 py-2 text-sm focus:outline-none focus:border-[#89978A] transition-colors"
-            />
-            <button
-              type="button"
-              className="text-[#F5F2EA] font-mono text-xs uppercase tracking-widest pb-1.5 border-b border-[#89978A] hover:text-[#89978A] transition-colors cursor-pointer shrink-0"
-            >
-              Subscribe →
-            </button>
-          </div>
+          <Link
+            href="/publications"
+            className="inline-block mt-3 text-[#F5F2EA] font-mono text-xs uppercase tracking-widest pb-1.5 border-b border-[#89978A] hover:text-[#89978A] transition-colors"
+          >
+            Read the analysis →
+          </Link>
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 py-10 border-t border-[#F5F2EA]/12 text-xs">
@@ -57,7 +49,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/forecasts" className="hover:text-white transition-colors">
-                  06 · Forecasts
+                  Forecasts · forthcoming
                 </Link>
               </li>
             </ul>
@@ -79,7 +71,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/playground" className="hover:text-white transition-colors">
-                  05 · Playground
+                  Interactive tools · forthcoming
                 </Link>
               </li>
             </ul>
@@ -95,10 +87,7 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li className="font-mono text-[11px] text-[#A4A39A]">
-                data/evals.json
-              </li>
-              <li className="font-mono text-[11px] text-[#A4A39A]">
-                data/progress.json
+                2015Q1–2024Q4 · 40 quarters
               </li>
             </ul>
           </div>
@@ -118,7 +107,7 @@ export function SiteFooter() {
             <TridentMark className="w-4 h-4 text-[#F5F2EA]/80" />
             <span>LABOUR MARKET INTELLIGENCE LAB · merSETA</span>
           </div>
-          <span>RESEARCH · MODELLING · FORECASTING</span>
+          <span>RESEARCH · DATA · METHODS</span>
         </div>
       </div>
     </footer>

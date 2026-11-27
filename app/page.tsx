@@ -15,43 +15,25 @@ const DIRECTORY = [
     num: "01",
     title: "Research",
     href: "/research",
-    desc: "Research questions, programmes and areas of investigation",
+    desc: "The lab's first published analysis of South African labour-market dynamics",
   },
   {
     num: "02",
     title: "Publications",
     href: "/publications",
-    desc: "Working papers, findings, technical reports and research notes",
+    desc: "Explore six animated charts, findings and their interpretation",
   },
   {
     num: "03",
-    title: "Models",
-    href: "/models",
-    desc: "Forecasting systems, Pareto benchmarks and behaviour audits",
+    title: "Data",
+    href: "/data",
+    desc: "Source, definitions, statistical approach and data limitations",
   },
   {
     num: "04",
-    title: "Data",
-    href: "/data",
-    desc: "Datasets, labour market indicators and source provenance",
-  },
-  {
-    num: "05",
-    title: "Playground",
-    href: "/playground",
-    desc: "Interactive experiments, scenario simulator and forecast explorer",
-  },
-  {
-    num: "06",
-    title: "Forecasts",
-    href: "/forecasts",
-    desc: "Occupational outlooks, skills projections and industry trends",
-  },
-  {
-    num: "07",
     title: "Methods",
     href: "/methods",
-    desc: "Modelling methodology, evaluation protocols and reproducibility",
+    desc: "Indicator definitions, estimation notes and caveats",
   },
 ];
 
@@ -90,16 +72,16 @@ export default function Home() {
               <ArchitecturalArrow className="w-3.5 h-3.5" />
             </Link>
             <Link
-              href="/playground"
+              href="/data"
               className="inline-flex items-center gap-2.5 text-[#F5F2EA]/80 pb-1.5 border-b border-[#F5F2EA]/30 text-xs font-mono uppercase tracking-widest hover:text-white hover:border-white transition-colors"
             >
-              Open Playground
+              Data &amp; Methods
             </Link>
             <Link
               href="/publications"
               className="inline-flex items-center gap-2.5 text-[#F5F2EA]/80 pb-1.5 border-b border-[#F5F2EA]/30 text-xs font-mono uppercase tracking-widest hover:text-white hover:border-white transition-colors"
             >
-              Research Notes
+              Read the Analysis
             </Link>
           </div>
         </div>
@@ -121,12 +103,7 @@ export default function Home() {
                   <div className="font-serif text-4xl sm:text-5xl text-[#171717] tracking-tight mb-3">
                     {item.value}
                   </div>
-                  <div className="w-20 h-[2px] bg-[#171717]/12 mx-auto mb-3 overflow-hidden">
-                    <div
-                      className="h-full bg-[#5E7361]"
-                      style={{ width: `${Math.round(item.fill * 100)}%` }}
-                    />
-                  </div>
+                  <div className="w-10 h-[2px] bg-[#5E7361] mx-auto mb-3" />
                   <p className="text-xs text-[#6E6D66] max-w-[230px] mx-auto leading-relaxed">
                     {item.label}
                   </p>
@@ -142,11 +119,10 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 sm:px-10">
           <Reveal>
             <p className="font-mono text-xs tracking-[0.18em] uppercase text-[#5E7361] mb-3">
-              RESEARCH · DATA · MODELS · FORECASTS
+              RESEARCH · DATA · METHODS
             </p>
             <h2 className="font-serif text-3xl sm:text-5xl tracking-tight text-[#171717] max-w-2xl mb-16">
-              An independent research observatory for South Africa&apos;s
-              evolving workforce.
+              Evidence on South Africa&apos;s changing labour market.
             </h2>
           </Reveal>
 
@@ -177,11 +153,11 @@ export default function Home() {
             ))}
           </div>
 
-          {/* 7-Destination Editorial Index */}
+          {/* Editorial Index */}
           <Reveal delay={160}>
             <div className="mt-24 pt-14 border-t border-[#171717]/15">
               <p className="font-mono text-xs tracking-[0.18em] uppercase text-[#6E6D66] mb-8">
-                LAB DIRECTORY · 01 — 07
+                LAB DIRECTORY · 01 — 04
               </p>
               <div className="divide-y divide-[#171717]/10 border-y border-[#171717]/10">
                 {DIRECTORY.map((item) => (

@@ -1,10 +1,13 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
+import nationalData from "@/web_data/01_national_trends.json";
+import provincialData from "@/web_data/02_provincial_comparison.json";
+import analysis from "@/web_data/research_analysis.json";
 
 /**
- * Motif 01: Networks — Animated Skills Ecosystem
- * Signal pulses flow along edges; emerging sage nodes softly breathe.
+ * Motif 01: Networks — Animated SA Labour & Education Cohort Network
+ * Driven by real 2024Q4 Stats SA LMDSA/QLFS figures with traveling SVG signal pulses.
  */
 export function SkillsEcosystemMotif({
   className = "w-full h-48",
@@ -12,26 +15,24 @@ export function SkillsEcosystemMotif({
   className?: string;
 }) {
   const nodes = [
-    { x: 90, y: 120, r: 3.5, signal: false, label: "OCC-412" },
-    { x: 185, y: 78, r: 4, signal: false, label: "MECH" },
-    { x: 195, y: 152, r: 3, signal: false, label: "" },
-    { x: 310, y: 55, r: 4.5, signal: true, label: "SIGNAL · PLC" },
-    { x: 325, y: 118, r: 3.5, signal: false, label: "GRID" },
-    { x: 430, y: 85, r: 5, signal: true, label: "EMERGING · HV" },
-    { x: 450, y: 150, r: 3, signal: false, label: "" },
-    { x: 540, y: 65, r: 3.5, signal: false, label: "SYS-09" },
+    { x: 74, y: 108, r: 4, signal: false, label: "WAP 45.8M" },
+    { x: 185, y: 60, r: 4.2, signal: true, label: "TERTIARY 14.6%" },
+    { x: 192, y: 146, r: 3.5, signal: false, label: "MATRIC 33.6%" },
+    { x: 318, y: 48, r: 3.8, signal: false, label: "EMPLOYED 17.4M" },
+    { x: 324, y: 118, r: 4.2, signal: false, label: "INCOMP. SEC 39.4%" },
+    { x: 446, y: 74, r: 5, signal: true, label: "YOUTH 15–24 · 59.6%" },
+    { x: 454, y: 148, r: 4, signal: true, label: "NEET 33.5%" },
   ];
 
   const edges: [number, number][] = [
     [0, 1],
     [0, 2],
     [1, 3],
-    [1, 4],
     [2, 4],
     [3, 5],
     [4, 5],
     [4, 6],
-    [5, 7],
+    [5, 6],
   ];
 
   return (
@@ -39,32 +40,38 @@ export function SkillsEcosystemMotif({
       viewBox="0 0 600 190"
       fill="none"
       className={className}
-      aria-label="Animated skills ecosystem network illustration"
+      aria-label="Animated South African labour and education cohort network"
     >
       {edges.map(([a, b], i) => {
         const isSignal = nodes[a].signal || nodes[b].signal;
+        const pathId = `lmi-edge-${i}`;
+        const d = `M ${nodes[a].x} ${nodes[a].y} L ${nodes[b].x} ${nodes[b].y}`;
         return (
           <g key={i}>
-            <line
-              x1={nodes[a].x}
-              y1={nodes[a].y}
-              x2={nodes[b].x}
-              y2={nodes[b].y}
+            <path
+              id={pathId}
+              d={d}
               stroke={isSignal ? "#5E7361" : "#171717"}
-              strokeOpacity={isSignal ? 0.28 : 0.18}
+              strokeOpacity={isSignal ? 0.32 : 0.16}
               strokeWidth={isSignal ? 1.1 : 0.85}
             />
             {isSignal && (
-              <line
-                x1={nodes[a].x}
-                y1={nodes[a].y}
-                x2={nodes[b].x}
-                y2={nodes[b].y}
-                stroke="#5E7361"
-                strokeOpacity="0.85"
-                strokeWidth="1.25"
-                className="animate-lmi-dash"
-              />
+              <>
+                <path
+                  d={d}
+                  stroke="#5E7361"
+                  strokeOpacity="0.7"
+                  strokeWidth="1.2"
+                  className="animate-lmi-dash"
+                />
+                <circle r="2" fill="#5E7361" opacity="0.9">
+                  <animateMotion
+                    dur={`${4.5 + (i % 3) * 1.4}s`}
+                    repeatCount="indefinite"
+                    path={d}
+                  />
+                </circle>
+              </>
             )}
           </g>
         );
@@ -87,9 +94,9 @@ export function SkillsEcosystemMotif({
                 cy={n.y}
                 r={n.r + 13}
                 stroke="#5E7361"
-                strokeOpacity="0.18"
+                strokeOpacity="0.16"
                 className="animate-lmi-pulse"
-                style={{ animationDelay: "1.4s" }}
+                style={{ animationDelay: `${0.8 + i * 0.35}s` }}
               />
             </>
           )}
@@ -99,16 +106,14 @@ export function SkillsEcosystemMotif({
             r={n.r}
             fill={n.signal ? "#5E7361" : "#171717"}
           />
-          {n.label && (
-            <text
-              x={n.x + 10}
-              y={n.y + 3}
-              className="font-mono text-[9px]"
-              fill={n.signal ? "#5E7361" : "#6E6D66"}
-            >
-              {n.label}
-            </text>
-          )}
+          <text
+            x={n.x + 10}
+            y={n.y + 3}
+            className="font-mono text-[8.5px] tracking-wide"
+            fill={n.signal ? "#5E7361" : "#6E6D66"}
+          >
+            {n.label}
+          </text>
         </g>
       ))}
     </svg>
@@ -116,71 +121,138 @@ export function SkillsEcosystemMotif({
 }
 
 /**
- * Motif 02: Contours — Animated Future Horizon
- * Topographic lines gently drift; the sage trajectory flows outward.
+ * Motif 02: Contours — Real 40-Quarter Trajectory Contours (2015Q1–2024Q4)
+ * Plots actual Stats SA official & expanded unemployment contours with COVID-19 & 2021Q4 peak markers.
  */
 export function FutureHorizonMotif({
   className = "w-full h-44",
 }: {
   className?: string;
 }) {
+  const rows = nationalData.data;
+  const W = 640;
+  const H = 170;
+  const xAt = (i: number) => 20 + (i / (rows.length - 1)) * (W - 40);
+  const yAt = (v: number) => H - 24 - ((v - 18) / 30) * (H - 46);
+
+  const officialPath = rows
+    .map((d, i) => `${i === 0 ? "M" : "L"} ${xAt(i).toFixed(1)} ${yAt(d.official_rate).toFixed(1)}`)
+    .join(" ");
+  const expandedPath = rows
+    .map((d, i) => `${i === 0 ? "M" : "L"} ${xAt(i).toFixed(1)} ${yAt(d.expanded_rate).toFixed(1)}`)
+    .join(" ");
+
+  const peakIdx = rows.findIndex((d) => d.period === "2021Q4");
+  const covidIdx = rows.findIndex((d) => d.period === "2020Q2");
+
   return (
     <svg
-      viewBox="0 0 640 170"
+      viewBox={`0 0 ${W} ${H}`}
       fill="none"
       className={className}
-      aria-label="Animated future horizon topographic contours illustration"
+      aria-label="Animated 2015–2024 South Africa unemployment contour trajectory"
     >
-      {[0, 1, 2, 3, 4, 5].map((i) => (
+      {/* Subtle topographic contour echoes */}
+      {[-12, -6, 6, 12].map((offset, idx) => (
         <path
-          key={i}
-          d={`M 0 ${130 - i * 14} C 160 ${122 - i * 12}, 260 ${
-            95 - i * 10
-          }, 360 ${88 - i * 9} C 460 ${80 - i * 11}, 540 ${60 - i * 14}, 640 ${
-            42 - i * 8
-          }`}
-          stroke={i === 3 ? "#5E7361" : "#171717"}
-          strokeOpacity={i === 3 ? 0.85 : 0.16 + i * 0.04}
-          strokeWidth={i === 3 ? 1.5 : 0.85}
-          className={
-            i === 3 ? "animate-lmi-dash" : "animate-lmi-contour"
-          }
-          style={{ animationDelay: `${i * 0.6}s` }}
+          key={offset}
+          d={officialPath}
+          transform={`translate(0, ${offset})`}
+          stroke="#171717"
+          strokeOpacity="0.1"
+          strokeWidth="0.8"
+          className="animate-lmi-contour"
+          style={{ animationDelay: `${idx * 0.7}s` }}
         />
       ))}
-      <circle
-        cx="360"
-        cy="61"
-        r="9"
+
+      {/* Expanded rate trajectory */}
+      <path
+        d={expandedPath}
         stroke="#5E7361"
-        strokeOpacity="0.35"
-        className="animate-lmi-pulse"
+        strokeOpacity="0.85"
+        strokeWidth="1.6"
+        className="animate-lmi-dash"
       />
-      <circle cx="360" cy="61" r="3.5" fill="#5E7361" />
-      <text x="374" y="64" className="font-mono text-[9px]" fill="#5E7361">
-        T+12M DIVERGENCE
-      </text>
+
+      {/* Official rate trajectory */}
+      <path d={officialPath} stroke="#171717" strokeOpacity="0.75" strokeWidth="1.4" />
+
+      {/* 2020Q2 Lockdown Trough */}
+      {covidIdx >= 0 && (
+        <g>
+          <circle
+            cx={xAt(covidIdx)}
+            cy={yAt(rows[covidIdx].official_rate)}
+            r="3"
+            fill="#171717"
+          />
+          <text
+            x={xAt(covidIdx) - 24}
+            y={yAt(rows[covidIdx].official_rate) + 15}
+            className="font-mono text-[8.5px]"
+            fill="#6E6D66"
+          >
+            2020Q2 · 23.1%
+          </text>
+        </g>
+      )}
+
+      {/* 2021Q4 Peak Marker */}
+      {peakIdx >= 0 && (
+        <g>
+          <circle
+            cx={xAt(peakIdx)}
+            cy={yAt(rows[peakIdx].official_rate)}
+            r="9"
+            stroke="#5E7361"
+            strokeOpacity="0.35"
+            className="animate-lmi-pulse"
+          />
+          <circle
+            cx={xAt(peakIdx)}
+            cy={yAt(rows[peakIdx].official_rate)}
+            r="3.5"
+            fill="#5E7361"
+          />
+          <text
+            x={xAt(peakIdx) + 10}
+            y={yAt(rows[peakIdx].official_rate) - 6}
+            className="font-mono text-[8.5px]"
+            fill="#5E7361"
+          >
+            2021Q4 PEAK · {analysis.kpis.peak_official_rate.value.toFixed(1)}%
+          </text>
+        </g>
+      )}
     </svg>
   );
 }
 
 /**
- * Motif 03: Observations — Animated Research Instrument
- * Concentric measurement rings counter-rotate; radial sweep scans observations.
+ * Motif 03: Observations — Spatial & Provincial Observation Instrument
+ * Counter-rotating rings locking onto real 2024Q4 provincial & geo-type benchmarks.
  */
 export function ResearchInstrumentMotif({
   className = "w-full h-44",
 }: {
   className?: string;
 }) {
+  const markers = [
+    { x: 52, y: -44, label: "TRADITIONAL 41.5%" },
+    { x: -64, y: -28, label: "NW 41.1%" },
+    { x: 40, y: 36, label: "URBAN 29.4%" },
+    { x: -42, y: 40, label: "WC 19.3%" },
+  ];
+
   return (
     <svg
-      viewBox="0 0 400 180"
+      viewBox="0 0 460 180"
       fill="none"
       className={className}
-      aria-label="Animated research observation instrument illustration"
+      aria-label="Animated spatial and provincial labour observation instrument"
     >
-      <g transform="translate(200, 90)">
+      <g transform="translate(230, 90)">
         <circle
           cx="0"
           cy="0"
@@ -200,68 +272,65 @@ export function ResearchInstrumentMotif({
           strokeDasharray="6 4"
           className="animate-lmi-spin-rev"
         />
-        <circle cx="0" cy="0" r="84" stroke="#171717" strokeOpacity="0.14" />
+        <circle cx="0" cy="0" r="84" stroke="#171717" strokeOpacity="0.12" />
 
-        <line
-          x1="-110"
-          y1="0"
-          x2="110"
-          y2="0"
-          stroke="#171717"
-          strokeOpacity="0.14"
-        />
-        <line
-          x1="0"
-          y1="-88"
-          x2="0"
-          y2="88"
-          stroke="#171717"
-          strokeOpacity="0.14"
-        />
+        <line x1="-130" y1="0" x2="130" y2="0" stroke="#171717" strokeOpacity="0.14" />
+        <line x1="0" y1="-88" x2="0" y2="88" stroke="#171717" strokeOpacity="0.14" />
 
-        {/* Slowly sweeping observation arm */}
-        <g className="animate-lmi-spin" style={{ animationDuration: "28s" }}>
+        {/* Sweeping observation arm */}
+        <g className="animate-lmi-spin" style={{ animationDuration: "24s" }}>
           <line
             x1="0"
             y1="0"
             x2="68"
             y2="0"
             stroke="#5E7361"
-            strokeOpacity="0.5"
-            strokeWidth="1"
+            strokeOpacity="0.55"
+            strokeWidth="1.1"
           />
           <circle cx="68" cy="0" r="2.2" fill="#5E7361" />
         </g>
 
-        <circle
-          cx="48"
-          cy="-48"
-          r="8"
-          stroke="#5E7361"
-          strokeOpacity="0.35"
-          className="animate-lmi-pulse"
-        />
-        <circle cx="48" cy="-48" r="3.5" fill="#5E7361" />
-        <line
-          x1="0"
-          y1="0"
-          x2="48"
-          y2="-48"
-          stroke="#5E7361"
-          strokeOpacity="0.6"
-          strokeWidth="1"
-        />
-        <text x="58" y="-45" className="font-mono text-[9px]" fill="#5E7361">
-          OBS-04 · 0.94
-        </text>
+        {markers.map((m, idx) => (
+          <g key={m.label}>
+            <line
+              x1="0"
+              y1="0"
+              x2={m.x}
+              y2={m.y}
+              stroke="#5E7361"
+              strokeOpacity="0.22"
+              strokeWidth="0.8"
+            />
+            <circle
+              cx={m.x}
+              cy={m.y}
+              r="7"
+              stroke="#5E7361"
+              strokeOpacity="0.3"
+              className="animate-lmi-pulse"
+              style={{ animationDelay: `${idx * 0.9}s` }}
+            />
+            <circle cx={m.x} cy={m.y} r="3" fill={idx === 0 ? "#5E7361" : "#171717"} />
+            <text
+              x={m.x > 0 ? m.x + 8 : m.x - 8}
+              y={m.y + 3}
+              textAnchor={m.x > 0 ? "start" : "end"}
+              className="font-mono text-[8.5px]"
+              fill={idx === 0 ? "#5E7361" : "#6E6D66"}
+            >
+              {m.label}
+            </text>
+          </g>
+        ))}
       </g>
     </svg>
   );
 }
 
 /**
- * Reusable Animated Illustration inspired by the Dithered/Halftone Landscape screenshot.
- * Renders a living ASCII/stipple mountain-and-valley labour landscape on HTML5 Canvas.
+ * Reusable Animated Halftone Elevation Field driven by real 40-quarter QLFS series.
+ * Ink stipples trace Official Rate; Sage ridge traces Expanded Rate (2015Q1–2024Q4).
  */
 export function HalftoneLandscapeIllustration({
   className = "w-full h-56",
@@ -276,6 +345,7 @@ export function HalftoneLandscapeIllustration({
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
+    const rows = nationalData.data;
     let animId = 0;
     let width = 0;
     let height = 0;
@@ -298,51 +368,48 @@ export function HalftoneLandscapeIllustration({
 
     let t = 0;
     const draw = () => {
-      if (!reduced) t += 0.012;
+      if (!reduced) t += 0.015;
       ctx.clearRect(0, 0, width, height);
 
       const cols = Math.floor(width / 7);
-      const rows = Math.floor(height / 7);
+      const gridRows = Math.floor(height / 7);
 
       for (let c = 0; c < cols; c++) {
         const nx = c / Math.max(cols - 1, 1);
-        // Two overlapping mountain ridges + gentle animated drift
-        const ridge1 =
-          0.32 +
-          0.26 * Math.sin(nx * Math.PI * 2.2 + 0.6) +
-          0.08 * Math.cos(nx * 11 + t * 0.6);
-        const ridge2 =
-          0.52 +
-          0.22 * Math.cos(nx * Math.PI * 1.8 - 0.5) +
-          0.06 * Math.sin(nx * 9 - t * 0.5);
+        const fIdx = nx * (rows.length - 1);
+        const i0 = Math.floor(fIdx);
+        const i1 = Math.min(i0 + 1, rows.length - 1);
+        const frac = fIdx - i0;
 
-        const peak = Math.min(ridge1, ridge2);
+        const official =
+          rows[i0].official_rate * (1 - frac) + rows[i1].official_rate * frac;
+        const expanded =
+          rows[i0].expanded_rate * (1 - frac) + rows[i1].expanded_rate * frac;
 
-        for (let r = 0; r < rows; r++) {
-          const ny = r / Math.max(rows - 1, 1);
-          if (ny < peak) continue;
+        // Map rates (18%..50%) into vertical canvas normalized height
+        const expRidge = 1 - (expanded - 18) / 34 + Math.sin(nx * 8 + t) * 0.012;
+        const offRidge = 1 - (official - 18) / 34 + Math.cos(nx * 6 - t) * 0.01;
 
-          const depth = (ny - peak) / Math.max(1 - peak, 0.01);
-          const wave = Math.sin(c * 0.45 + r * 0.35 + t);
-          if (depth < 0.08 && wave < -0.2) continue;
+        for (let r = 0; r < gridRows; r++) {
+          const ny = r / Math.max(gridRows - 1, 1);
+          if (ny < expRidge) continue;
 
-          const isSignalBand =
-            Math.abs(ny - ridge1) < 0.035 && nx > 0.25 && nx < 0.78;
+          const inExpandedBand = ny >= expRidge && ny < offRidge;
+          const depth = (ny - expRidge) / Math.max(1 - expRidge, 0.01);
+          const shimmer = Math.sin(c * 0.35 + r * 0.25 + t);
 
-          ctx.fillStyle = isSignalBand ? "#5E7361" : "#171717";
-          ctx.globalAlpha = isSignalBand
-            ? 0.75
-            : Math.min(0.55, 0.1 + depth * 0.42 + wave * 0.06);
+          ctx.fillStyle = inExpandedBand ? "#5E7361" : "#171717";
+          ctx.globalAlpha = inExpandedBand
+            ? 0.45 + shimmer * 0.14
+            : Math.min(0.52, 0.12 + depth * 0.38 + shimmer * 0.05);
 
-          const size = depth > 0.55 ? 2.1 : 1.4;
+          const size = depth > 0.55 ? 2.0 : 1.4;
           ctx.fillRect(c * 7, r * 7, size, size);
         }
       }
 
       ctx.globalAlpha = 1;
-      if (!reduced) {
-        animId = requestAnimationFrame(draw);
-      }
+      if (!reduced) animId = requestAnimationFrame(draw);
     };
 
     draw();
@@ -357,21 +424,22 @@ export function HalftoneLandscapeIllustration({
     <canvas
       ref={canvasRef}
       className={`${className} block`}
-      aria-label="Animated halftone labour landscape illustration"
+      aria-label="Animated halftone elevation field of 2015–2024 South Africa official and expanded unemployment"
     />
   );
 }
 
 /**
- * Reusable Animated Illustration inspired by the 'Stillness' stepped strata screenshot.
+ * Reusable Animated Stepped Strata driven by real 2024Q4 Provincial Unemployment Rankings.
  */
 export function SteppedStrataIllustration({
   className = "w-full h-24",
 }: {
   className?: string;
 }) {
-  const left = [52, 84, 120, 162, 210, 260];
-  const right = [60, 96, 138, 184, 232];
+  const sorted = [...provincialData.comparison]
+    .sort((a, b) => b.official_rate_end - a.official_rate_end)
+    .slice(0, 6);
 
   return (
     <svg
@@ -379,40 +447,42 @@ export function SteppedStrataIllustration({
       fill="none"
       preserveAspectRatio="none"
       className={className}
-      aria-label="Animated stepped topographic strata illustration"
+      aria-label="Animated provincial unemployment strata illustration"
     >
-      {left.map((w, i) => (
-        <rect
-          key={`l-${i}`}
-          x="0"
-          y={12 + i * 11}
-          width={w}
-          height="7"
-          fill={i === 3 ? "#5E7361" : "#171717"}
-          fillOpacity={i === 3 ? 0.75 : 0.12 + i * 0.1}
-          className="animate-lmi-strata"
-          style={{
-            transformOrigin: "left center",
-            animationDelay: `${i * 0.45}s`,
-          }}
-        />
-      ))}
-      {right.map((w, i) => (
-        <rect
-          key={`r-${i}`}
-          x={1000 - w}
-          y={20 + i * 11}
-          width={w}
-          height="7"
-          fill={i === 2 ? "#5E7361" : "#B9A88C"}
-          fillOpacity={i === 2 ? 0.7 : 0.25 + i * 0.12}
-          className="animate-lmi-strata"
-          style={{
-            transformOrigin: "right center",
-            animationDelay: `${i * 0.55}s`,
-          }}
-        />
-      ))}
+      {sorted.map((p, i) => {
+        const leftW = p.official_rate_end * 6.8;
+        const rightW = p.expanded_rate_end * 5.2;
+        return (
+          <g key={p.province}>
+            <rect
+              x="0"
+              y={10 + i * 11}
+              width={leftW}
+              height="6.5"
+              fill={i === 0 ? "#5E7361" : "#171717"}
+              fillOpacity={i === 0 ? 0.78 : 0.14 + (5 - i) * 0.09}
+              className="animate-lmi-strata"
+              style={{
+                transformOrigin: "left center",
+                animationDelay: `${i * 0.45}s`,
+              }}
+            />
+            <rect
+              x={1000 - rightW}
+              y={10 + i * 11}
+              width={rightW}
+              height="6.5"
+              fill={i === 0 ? "#5E7361" : "#B9A88C"}
+              fillOpacity={i === 0 ? 0.65 : 0.25 + (5 - i) * 0.08}
+              className="animate-lmi-strata"
+              style={{
+                transformOrigin: "right center",
+                animationDelay: `${i * 0.55}s`,
+              }}
+            />
+          </g>
+        );
+      })}
     </svg>
   );
 }

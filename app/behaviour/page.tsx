@@ -1,18 +1,16 @@
 import React from "react";
-import { BehaviourInspector } from "@/components/BehaviourInspector";
-import { SteppedHorizon } from "@/components/SteppedHorizon";
+import { NotPublished } from "@/components/NotPublished";
 
 export const metadata = {
-  title: "Model Behaviour — Trident of Poseidon",
-  description:
-    "Mechanistic audits and shock-reasoning traces for Poseidon labour market intelligence models.",
+  title: "Model Behaviour — Labour Market Intelligence Lab",
+  description: "No model behaviour studies have been published by the lab yet.",
 };
 
 export default function BehaviourPage() {
   return (
-    <div className="bg-[#FAF8F4] pt-20">
-      <BehaviourInspector />
-      <SteppedHorizon variant="ridge" />
-    </div>
+    <NotPublished
+      section="Model behaviour"
+      title="No model behaviour studies have been published yet."
+    />
   );
 }

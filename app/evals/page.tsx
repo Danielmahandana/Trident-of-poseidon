@@ -1,18 +1,16 @@
 import React from "react";
-import { EvalsWorkbench } from "@/components/EvalsWorkbench";
-import { SteppedHorizon } from "@/components/SteppedHorizon";
+import { NotPublished } from "@/components/NotPublished";
 
 export const metadata = {
-  title: "Evaluations — Trident of Poseidon",
-  description:
-    "Pareto-optimal labour forecasting benchmarks, horizon calibration, and sector skill-shift precision.",
+  title: "Evaluations — Labour Market Intelligence Lab",
+  description: "No model evaluations have been published by the lab yet.",
 };
 
 export default function EvalsPage() {
   return (
-    <div className="bg-[#FAF8F4] pt-20">
-      <EvalsWorkbench />
-      <SteppedHorizon variant="basin" />
-    </div>
+    <NotPublished
+      section="Evaluations"
+      title="No model evaluations have been published yet."
+    />
   );
 }

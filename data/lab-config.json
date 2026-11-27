@@ -3,40 +3,40 @@
   "institution": "merSETA",
   "projectCode": "TRIDENT OF POSEIDON",
   "tagline": "Understanding the future of work.",
-  "subtitle": "We study how industries evolve, how skills change and how technological and economic forces reshape the labour market. Through research, data and computational modelling, we develop new ways to understand and anticipate the future of work.",
+  "subtitle": "We study how industries evolve, how skills change and how technological and economic forces reshape the South African labour market—grounded in 40 continuous quarters of Stats SA LMDSA / QLFS microdata (2015Q1–2024Q4).",
   "releaseTag": "RESEARCH · MODELLING · FORECASTING",
   "telemetry": [
     {
-      "value": "94.2%",
-      "label": "Calibration on 12-month occupational outlook benchmarks",
-      "fill": 0.94
+      "value": "31.52%",
+      "label": "Official unemployment rate in 2024Q4 (+5.37 pp since 2015Q1; 41.48% expanded)",
+      "fill": 0.63
     },
     {
-      "value": "14.8M",
-      "label": "Longitudinal postings, skill signals & wage observations",
-      "fill": 0.82
+      "value": "45.78M",
+      "label": "South African working-age population in 2024Q4 (17.37M employed)",
+      "fill": 0.78
     },
     {
-      "value": "312",
-      "label": "Held-out regional labour shock evaluations",
-      "fill": 0.76
+      "value": "59.64%",
+      "label": "Youth (15–24) official unemployment rate (33.54% NEET share)",
+      "fill": 0.89
     }
   ],
   "pillars": [
     {
       "code": "01 / NETWORKS",
       "title": "The Skills Ecosystem",
-      "description": "Mapping how 18,400 occupational tasks and competencies branch, cluster, and recombine across South African manufacturing, engineering, and services."
+      "description": "Analysing educational attainment premiums (14.59% tertiary vs. 39.38% incomplete secondary unemployment) and school-to-work transition barriers."
     },
     {
       "code": "02 / CONTOURS",
-      "title": "Forecasts & Outlooks",
-      "description": "Strictly proper scoring rules and multi-horizon projections that trace diverging occupational trajectories before they appear in census lag."
+      "title": "Longitudinal Trajectories",
+      "description": "40 continuous quarters of Stats SA LMDSA & QLFS microdata (2015Q1–2024Q4) with Taylor-linearised 95% confidence intervals."
     },
     {
       "code": "03 / OBSERVATIONS",
-      "title": "Evidence & Methods",
-      "description": "Open working papers, mechanistic model audits, and reproducible datasets turning raw labour market signals into institutional evidence."
+      "title": "Spatial & Provincial Evidence",
+      "description": "Documenting regional inequality from Western Cape (19.27%) to North West (41.13%) and the 15.13 pp discouragement gap in Traditional areas."
     }
   ]
 }

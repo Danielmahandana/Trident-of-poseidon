@@ -1,8 +1,17 @@
-# Trident of Poseidon — Research Data Guide
+# Research data
 
-All live charts, evaluation benchmarks, model behaviour traces, and progress logs on the landing page are driven directly by the JSON files in this directory. You can update the site continuously without touching any UI code:
+The lab's first publication is based on the Statistics South Africa Labour
+Market Dynamics in South Africa (LMDSA) and Quarterly Labour Force Survey
+(QLFS) microdata. Its supplied analysis covers 2015Q1–2024Q4.
 
-- **`lab-config.json`** — Update the headline telemetry metrics (`94.2%`, `14.8M`, etc.), active release tag (`REV 2026.11`), and research pillars.
-- **`evals.json`** — Add new model checkpoints, Pareto frontier points, horizon calibration curves, or sector precision bars. The interactive workbench automatically renders any new series or suite.
-- **`behaviour.json`** — Add new model behaviour case studies (input signal, 4-stage reasoning graph, baseline vs. current comparison, and mechanistic audit notes).
-- **`progress.json`** — Prepend new lab changelog entries (`Eval`, `Model`, `Dataset`, `Field Note`) to show constant research momentum.
+- **`../web_data/research_analysis.json`** — Source, methodology, caveats,
+  summary findings, and headline indicators.
+- **`../web_data/01_national_trends.json`** through
+  **`../web_data/06_agegroup_trends.json`** — Quarterly data used by the
+  publication's charts.
+- **`lab-config.json`** — Site identity and homepage figures drawn from the
+  published analysis.
+
+The model evaluation, behaviour, and progress examples previously stored in
+this directory were illustrative placeholders and have been removed from the
+site.

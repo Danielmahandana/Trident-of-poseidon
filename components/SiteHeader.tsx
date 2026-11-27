@@ -9,10 +9,7 @@ import { TridentMark } from "./TridentMark";
 const NAV_ITEMS = [
   { href: "/research", label: "Research" },
   { href: "/publications", label: "Publications" },
-  { href: "/models", label: "Models" },
   { href: "/data", label: "Data" },
-  { href: "/playground", label: "Playground" },
-  { href: "/forecasts", label: "Forecasts" },
   { href: "/methods", label: "Methods" },
 ];
 
@@ -98,11 +95,11 @@ export function SiteHeader() {
 
         {/* Compact mobile link to Research */}
         <div className="flex lg:hidden items-center gap-4 text-xs font-mono">
-          <Link href="/models" className="hover:opacity-75">
-            Models
+          <Link href="/research" className="hover:opacity-75">
+            Research
           </Link>
-          <Link href="/playground" className="hover:opacity-75">
-            Playground
+          <Link href="/data" className="hover:opacity-75">
+            Data
           </Link>
           <Link href="/publications" className="hover:opacity-75">
             Notes

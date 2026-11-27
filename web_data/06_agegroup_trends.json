@@ -1,0 +1,5275 @@
+{
+  "id": "agegroup_trends",
+  "title": "Labour Market Outcomes by 5-Year Age Band (Working Age)",
+  "chart_type": "heatmap_or_multi_line",
+  "periods": [
+    "2015Q1",
+    "2015Q2",
+    "2015Q3",
+    "2015Q4",
+    "2016Q1",
+    "2016Q2",
+    "2016Q3",
+    "2016Q4",
+    "2017Q1",
+    "2017Q2",
+    "2017Q3",
+    "2017Q4",
+    "2018Q1",
+    "2018Q2",
+    "2018Q3",
+    "2018Q4",
+    "2019Q1",
+    "2019Q2",
+    "2019Q3",
+    "2019Q4",
+    "2020Q1",
+    "2020Q2",
+    "2020Q3",
+    "2020Q4",
+    "2021Q1",
+    "2021Q2",
+    "2021Q3",
+    "2021Q4",
+    "2022Q1",
+    "2022Q2",
+    "2022Q3",
+    "2022Q4",
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4"
+  ],
+  "series_by_agegroup": {
+    "15-19": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 58.8734,
+        "expanded_rate": 74.5936,
+        "participation_rate": 7.8577,
+        "absorption_rate": 3.2316,
+        "working_age_pop": 5147001.9048
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 59.6997,
+        "expanded_rate": 76.1494,
+        "participation_rate": 6.4684,
+        "absorption_rate": 2.6068,
+        "working_age_pop": 5141680.1796
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 59.0186,
+        "expanded_rate": 76.1259,
+        "participation_rate": 5.8972,
+        "absorption_rate": 2.4167,
+        "working_age_pop": 5135807.3085
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 64.082,
+        "expanded_rate": 80.3369,
+        "participation_rate": 5.2287,
+        "absorption_rate": 1.878,
+        "working_age_pop": 5129509.8075
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 68.8523,
+        "expanded_rate": 81.8173,
+        "participation_rate": 6.6713,
+        "absorption_rate": 2.078,
+        "working_age_pop": 5123270.2795
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 65.1917,
+        "expanded_rate": 80.1501,
+        "participation_rate": 6.1735,
+        "absorption_rate": 2.1489,
+        "working_age_pop": 5117053.7733
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 66.9599,
+        "expanded_rate": 80.6895,
+        "participation_rate": 6.315,
+        "absorption_rate": 2.0865,
+        "working_age_pop": 5111061.4486
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 57.6397,
+        "expanded_rate": 76.9326,
+        "participation_rate": 5.9641,
+        "absorption_rate": 2.5264,
+        "working_age_pop": 5105385.9596
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 65.5801,
+        "expanded_rate": 81.0227,
+        "participation_rate": 6.4882,
+        "absorption_rate": 2.2332,
+        "working_age_pop": 5099755.1157
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 64.9779,
+        "expanded_rate": 80.53,
+        "participation_rate": 6.6097,
+        "absorption_rate": 2.3149,
+        "working_age_pop": 5094168.6343
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 60.0798,
+        "expanded_rate": 76.89,
+        "participation_rate": 6.3465,
+        "absorption_rate": 2.5336,
+        "working_age_pop": 5089698.3096
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 56.0429,
+        "expanded_rate": 75.9678,
+        "participation_rate": 5.5616,
+        "absorption_rate": 2.4447,
+        "working_age_pop": 5086426.94
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 63.0267,
+        "expanded_rate": 80.0147,
+        "participation_rate": 5.8527,
+        "absorption_rate": 2.164,
+        "working_age_pop": 5083184.2497
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 67.2746,
+        "expanded_rate": 83.4727,
+        "participation_rate": 5.1243,
+        "absorption_rate": 1.677,
+        "working_age_pop": 5079970.0095
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 65.9387,
+        "expanded_rate": 81.9115,
+        "participation_rate": 5.6307,
+        "absorption_rate": 1.9179,
+        "working_age_pop": 5076687.4892
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 62.6669,
+        "expanded_rate": 78.3865,
+        "participation_rate": 5.6109,
+        "absorption_rate": 2.0947,
+        "working_age_pop": 5073407.5076
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 63.4706,
+        "expanded_rate": 80.176,
+        "participation_rate": 5.3374,
+        "absorption_rate": 1.9497,
+        "working_age_pop": 5070154.8221
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 65.7459,
+        "expanded_rate": 81.0049,
+        "participation_rate": 5.182,
+        "absorption_rate": 1.7751,
+        "working_age_pop": 5066929.2381
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 65.1069,
+        "expanded_rate": 79.6348,
+        "participation_rate": 5.5578,
+        "absorption_rate": 1.9393,
+        "working_age_pop": 5064786.2058
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 68.0494,
+        "expanded_rate": 82.1136,
+        "participation_rate": 5.1855,
+        "absorption_rate": 1.6568,
+        "working_age_pop": 5063759.2475
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 71.5374,
+        "expanded_rate": 83.2913,
+        "participation_rate": 6.4139,
+        "absorption_rate": 1.8256,
+        "working_age_pop": 5062739.8263
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 72.471,
+        "expanded_rate": 89.4106,
+        "participation_rate": 2.4931,
+        "absorption_rate": 0.6863,
+        "working_age_pop": 5061693.8767
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 73.5975,
+        "expanded_rate": 85.6046,
+        "participation_rate": 3.3506,
+        "absorption_rate": 0.8846,
+        "working_age_pop": 5061582.5284
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 75.1479,
+        "expanded_rate": 85.342,
+        "participation_rate": 3.1553,
+        "absorption_rate": 0.7842,
+        "working_age_pop": 5062438.5129
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 76.5771,
+        "expanded_rate": 87.3258,
+        "participation_rate": 2.9958,
+        "absorption_rate": 0.7017,
+        "working_age_pop": 5063202.0821
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 81.7003,
+        "expanded_rate": 89.45,
+        "participation_rate": 4.4381,
+        "absorption_rate": 0.8122,
+        "working_age_pop": 5063986.3149
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 73.3846,
+        "expanded_rate": 84.5112,
+        "participation_rate": 4.2265,
+        "absorption_rate": 1.1249,
+        "working_age_pop": 5065722.9554
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 62.0008,
+        "expanded_rate": 77.1066,
+        "participation_rate": 4.5832,
+        "absorption_rate": 1.7416,
+        "working_age_pop": 5068410.9948
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 73.542,
+        "expanded_rate": 85.1505,
+        "participation_rate": 5.8533,
+        "absorption_rate": 1.5487,
+        "working_age_pop": 5071135.5896
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 78.4201,
+        "expanded_rate": 86.8205,
+        "participation_rate": 6.2815,
+        "absorption_rate": 1.3556,
+        "working_age_pop": 5073791.4045
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 73.9115,
+        "expanded_rate": 83.6193,
+        "participation_rate": 5.4675,
+        "absorption_rate": 1.4264,
+        "working_age_pop": 5077906.8825
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 75.8745,
+        "expanded_rate": 84.4709,
+        "participation_rate": 5.311,
+        "absorption_rate": 1.2813,
+        "working_age_pop": 5083382.0273
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 77.2475,
+        "expanded_rate": 85.1231,
+        "participation_rate": 6.4712,
+        "absorption_rate": 1.4724,
+        "working_age_pop": 5088841.6772
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 77.1641,
+        "expanded_rate": 84.6868,
+        "participation_rate": 6.2315,
+        "absorption_rate": 1.423,
+        "working_age_pop": 5094285.6102
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 67.151,
+        "expanded_rate": 78.3168,
+        "participation_rate": 5.395,
+        "absorption_rate": 1.7722,
+        "working_age_pop": 5102726.4299
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 73.364,
+        "expanded_rate": 82.2216,
+        "participation_rate": 5.394,
+        "absorption_rate": 1.4368,
+        "working_age_pop": 5113967.4669
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 70.3496,
+        "expanded_rate": 80.7499,
+        "participation_rate": 6.2649,
+        "absorption_rate": 1.8576,
+        "working_age_pop": 5125245.7118
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 75.3907,
+        "expanded_rate": 83.1541,
+        "participation_rate": 6.7387,
+        "absorption_rate": 1.6583,
+        "working_age_pop": 5136499.3262
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 72.7886,
+        "expanded_rate": 82.8399,
+        "participation_rate": 6.0489,
+        "absorption_rate": 1.646,
+        "working_age_pop": 5149564.709
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 70.6046,
+        "expanded_rate": 81.6096,
+        "participation_rate": 5.9162,
+        "absorption_rate": 1.7391,
+        "working_age_pop": 5164217.5159
+      }
+    ],
+    "20-24": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 48.8866,
+        "expanded_rate": 60.6769,
+        "participation_rate": 47.688,
+        "absorption_rate": 24.375,
+        "working_age_pop": 5133710.9628
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 48.546,
+        "expanded_rate": 60.6985,
+        "participation_rate": 45.9195,
+        "absorption_rate": 23.6274,
+        "working_age_pop": 5147288.8348
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 48.8154,
+        "expanded_rate": 59.7139,
+        "participation_rate": 47.6654,
+        "absorption_rate": 24.3973,
+        "working_age_pop": 5159627.7974
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 48.8193,
+        "expanded_rate": 60.3485,
+        "participation_rate": 46.1413,
+        "absorption_rate": 23.6154,
+        "working_age_pop": 5170486.0733
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 52.4945,
+        "expanded_rate": 64.6069,
+        "participation_rate": 46.7004,
+        "absorption_rate": 22.1853,
+        "working_age_pop": 5181304.7249
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 52.1978,
+        "expanded_rate": 63.793,
+        "participation_rate": 45.0833,
+        "absorption_rate": 21.5508,
+        "working_age_pop": 5192143.5671
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 52.5048,
+        "expanded_rate": 62.8137,
+        "participation_rate": 46.9108,
+        "absorption_rate": 22.2804,
+        "working_age_pop": 5200982.2714
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 50.0621,
+        "expanded_rate": 61.4725,
+        "participation_rate": 46.2896,
+        "absorption_rate": 23.1161,
+        "working_age_pop": 5207700.4206
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 52.7783,
+        "expanded_rate": 62.8243,
+        "participation_rate": 48.7657,
+        "absorption_rate": 23.028,
+        "working_age_pop": 5214402.2301
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 54.6252,
+        "expanded_rate": 64.9138,
+        "participation_rate": 46.7615,
+        "absorption_rate": 21.2179,
+        "working_age_pop": 5221087.3694
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 51.1637,
+        "expanded_rate": 62.2676,
+        "participation_rate": 46.7437,
+        "absorption_rate": 22.8279,
+        "working_age_pop": 5225424.6318
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 50.5302,
+        "expanded_rate": 61.8642,
+        "participation_rate": 45.6591,
+        "absorption_rate": 22.5875,
+        "working_age_pop": 5227339.1151
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 51.0074,
+        "expanded_rate": 63.1809,
+        "participation_rate": 44.7634,
+        "absorption_rate": 21.9307,
+        "working_age_pop": 5229254.2451
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 52.1357,
+        "expanded_rate": 64.4622,
+        "participation_rate": 44.5284,
+        "absorption_rate": 21.3132,
+        "working_age_pop": 5231169.8087
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 51.2591,
+        "expanded_rate": 63.3657,
+        "participation_rate": 45.465,
+        "absorption_rate": 22.16,
+        "working_age_pop": 5231154.9623
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 53.7344,
+        "expanded_rate": 65.9377,
+        "participation_rate": 44.0979,
+        "absorption_rate": 20.4022,
+        "working_age_pop": 5229230.1402
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 54.2344,
+        "expanded_rate": 67.351,
+        "participation_rate": 43.6566,
+        "absorption_rate": 19.9797,
+        "working_age_pop": 5227325.7598
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 55.385,
+        "expanded_rate": 66.4397,
+        "participation_rate": 46.2296,
+        "absorption_rate": 20.6253,
+        "working_age_pop": 5225441.6124
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 57.4094,
+        "expanded_rate": 68.523,
+        "participation_rate": 45.1365,
+        "absorption_rate": 19.2239,
+        "working_age_pop": 5221579.5541
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 57.059,
+        "expanded_rate": 67.7197,
+        "participation_rate": 46.575,
+        "absorption_rate": 19.9998,
+        "working_age_pop": 5215847.642
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 57.3687,
+        "expanded_rate": 67.7583,
+        "participation_rate": 47.3179,
+        "absorption_rate": 20.1722,
+        "working_age_pop": 5210130.0478
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 50.6251,
+        "expanded_rate": 71.3124,
+        "participation_rate": 28.5891,
+        "absorption_rate": 14.1159,
+        "working_age_pop": 5204450.9487
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 60.1901,
+        "expanded_rate": 72.8225,
+        "participation_rate": 36.3162,
+        "absorption_rate": 14.4574,
+        "working_age_pop": 5197915.39
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 62.2678,
+        "expanded_rate": 72.6852,
+        "participation_rate": 37.5878,
+        "absorption_rate": 14.1827,
+        "working_age_pop": 5190617.3664
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 62.2401,
+        "expanded_rate": 73.4052,
+        "participation_rate": 37.7968,
+        "absorption_rate": 14.272,
+        "working_age_pop": 5183345.7108
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 62.5685,
+        "expanded_rate": 72.8525,
+        "participation_rate": 40.8679,
+        "absorption_rate": 15.2975,
+        "working_age_pop": 5176179.5861
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 65.8063,
+        "expanded_rate": 76.5262,
+        "participation_rate": 38.9128,
+        "absorption_rate": 13.3057,
+        "working_age_pop": 5169750.1246
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 66.9707,
+        "expanded_rate": 77.0236,
+        "participation_rate": 40.4472,
+        "absorption_rate": 13.3595,
+        "working_age_pop": 5164234.7287
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 62.6665,
+        "expanded_rate": 73.3885,
+        "participation_rate": 43.6495,
+        "absorption_rate": 16.2959,
+        "working_age_pop": 5158775.1875
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 59.13,
+        "expanded_rate": 69.5061,
+        "participation_rate": 46.5968,
+        "absorption_rate": 19.0441,
+        "working_age_pop": 5153337.2329
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 57.9297,
+        "expanded_rate": 68.5931,
+        "participation_rate": 45.818,
+        "absorption_rate": 19.2758,
+        "working_age_pop": 5149002.184
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 59.2945,
+        "expanded_rate": 69.2911,
+        "participation_rate": 45.9375,
+        "absorption_rate": 18.6991,
+        "working_age_pop": 5145850.072
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 60.1312,
+        "expanded_rate": 69.0292,
+        "participation_rate": 48.4904,
+        "absorption_rate": 19.3325,
+        "working_age_pop": 5142725.2976
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 58.5727,
+        "expanded_rate": 67.9735,
+        "participation_rate": 48.0226,
+        "absorption_rate": 19.8945,
+        "working_age_pop": 5139627.647
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 56.95,
+        "expanded_rate": 66.2259,
+        "participation_rate": 47.907,
+        "absorption_rate": 20.624,
+        "working_age_pop": 5136293.1358
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 57.8224,
+        "expanded_rate": 67.4237,
+        "participation_rate": 47.3318,
+        "absorption_rate": 19.9634,
+        "working_age_pop": 5132795.5864
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 58.3257,
+        "expanded_rate": 67.8845,
+        "participation_rate": 47.3511,
+        "absorption_rate": 19.7332,
+        "working_age_pop": 5129306.9326
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 58.7619,
+        "expanded_rate": 68.621,
+        "participation_rate": 47.4778,
+        "absorption_rate": 19.5789,
+        "working_age_pop": 5125846.1281
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 58.6005,
+        "expanded_rate": 68.8031,
+        "participation_rate": 47.1852,
+        "absorption_rate": 19.5345,
+        "working_age_pop": 5123315.1356
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 58.2555,
+        "expanded_rate": 68.5454,
+        "participation_rate": 47.3635,
+        "absorption_rate": 19.7716,
+        "working_age_pop": 5121738.4477
+      }
+    ],
+    "25-29": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 35.8478,
+        "expanded_rate": 45.5033,
+        "participation_rate": 72.0226,
+        "absorption_rate": 46.2041,
+        "working_age_pop": 4875951.5513
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 33.8419,
+        "expanded_rate": 43.776,
+        "participation_rate": 72.047,
+        "absorption_rate": 47.6649,
+        "working_age_pop": 4894415.8086
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 34.5989,
+        "expanded_rate": 43.6751,
+        "participation_rate": 72.4602,
+        "absorption_rate": 47.3898,
+        "working_age_pop": 4914363.3687
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 33.8968,
+        "expanded_rate": 43.3718,
+        "participation_rate": 72.3378,
+        "absorption_rate": 47.8176,
+        "working_age_pop": 4935375.2315
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 35.9349,
+        "expanded_rate": 45.2773,
+        "participation_rate": 72.6971,
+        "absorption_rate": 46.5735,
+        "working_age_pop": 4956340.7426
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 36.0261,
+        "expanded_rate": 45.9174,
+        "participation_rate": 70.28,
+        "absorption_rate": 44.9608,
+        "working_age_pop": 4977375.7749
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 36.5638,
+        "expanded_rate": 45.9192,
+        "participation_rate": 71.5496,
+        "absorption_rate": 45.3884,
+        "working_age_pop": 4998061.9265
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 36.7073,
+        "expanded_rate": 45.834,
+        "participation_rate": 72.3197,
+        "absorption_rate": 45.7731,
+        "working_age_pop": 5018066.2292
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 37.1754,
+        "expanded_rate": 46.3526,
+        "participation_rate": 72.1885,
+        "absorption_rate": 45.3522,
+        "working_age_pop": 5038050.0532
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 38.8864,
+        "expanded_rate": 47.6686,
+        "participation_rate": 71.9705,
+        "absorption_rate": 43.9838,
+        "working_age_pop": 5058012.3375
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 37.8212,
+        "expanded_rate": 47.4901,
+        "participation_rate": 71.1455,
+        "absorption_rate": 44.2374,
+        "working_age_pop": 5077566.6324
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 38.2356,
+        "expanded_rate": 48.4417,
+        "participation_rate": 68.9734,
+        "absorption_rate": 42.601,
+        "working_age_pop": 5096290.415
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 38.4225,
+        "expanded_rate": 48.9603,
+        "participation_rate": 70.5596,
+        "absorption_rate": 43.4488,
+        "working_age_pop": 5114991.7031
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 38.3067,
+        "expanded_rate": 48.3719,
+        "participation_rate": 70.7751,
+        "absorption_rate": 43.6635,
+        "working_age_pop": 5133669.5209
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 38.5889,
+        "expanded_rate": 48.5802,
+        "participation_rate": 71.0443,
+        "absorption_rate": 43.6291,
+        "working_age_pop": 5151893.4694
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 38.2894,
+        "expanded_rate": 48.4035,
+        "participation_rate": 71.4112,
+        "absorption_rate": 44.0683,
+        "working_age_pop": 5169269.7443
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 38.6901,
+        "expanded_rate": 48.8796,
+        "participation_rate": 70.8258,
+        "absorption_rate": 43.4232,
+        "working_age_pop": 5186621.4256
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 41.1853,
+        "expanded_rate": 51.1301,
+        "participation_rate": 70.5649,
+        "absorption_rate": 41.5025,
+        "working_age_pop": 5203947.6302
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 41.469,
+        "expanded_rate": 51.1221,
+        "participation_rate": 70.5823,
+        "absorption_rate": 41.3125,
+        "working_age_pop": 5219818.6506
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 41.4557,
+        "expanded_rate": 51.307,
+        "participation_rate": 70.953,
+        "absorption_rate": 41.5389,
+        "working_age_pop": 5233893.0178
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 42.519,
+        "expanded_rate": 52.8601,
+        "participation_rate": 70.2837,
+        "absorption_rate": 40.3997,
+        "working_age_pop": 5248016.8254
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 33.5853,
+        "expanded_rate": 54.7152,
+        "participation_rate": 51.2137,
+        "absorption_rate": 34.0134,
+        "working_age_pop": 5262107.5374
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 43.2598,
+        "expanded_rate": 55.8088,
+        "participation_rate": 62.1547,
+        "absorption_rate": 35.2667,
+        "working_age_pop": 5274543.1172
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 47.0821,
+        "expanded_rate": 56.9617,
+        "participation_rate": 67.2401,
+        "absorption_rate": 35.582,
+        "working_age_pop": 5285170.4075
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 49.2121,
+        "expanded_rate": 59.2071,
+        "participation_rate": 65.8787,
+        "absorption_rate": 33.4584,
+        "working_age_pop": 5295744.8005
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 48.5406,
+        "expanded_rate": 58.1763,
+        "participation_rate": 67.485,
+        "absorption_rate": 34.7274,
+        "working_age_pop": 5306365.4386
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 50.4195,
+        "expanded_rate": 61.739,
+        "participation_rate": 63.6602,
+        "absorption_rate": 31.563,
+        "working_age_pop": 5315374.3021
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 49.3321,
+        "expanded_rate": 59.8261,
+        "participation_rate": 66.3554,
+        "absorption_rate": 33.6209,
+        "working_age_pop": 5322639.4075
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 45.5868,
+        "expanded_rate": 56.2311,
+        "participation_rate": 67.6315,
+        "absorption_rate": 36.8004,
+        "working_age_pop": 5329856.1515
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 44.9162,
+        "expanded_rate": 54.5206,
+        "participation_rate": 69.8957,
+        "absorption_rate": 38.5012,
+        "working_age_pop": 5337091.3288
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 44.2498,
+        "expanded_rate": 53.8654,
+        "participation_rate": 69.2046,
+        "absorption_rate": 38.5817,
+        "working_age_pop": 5341779.0776
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 44.7073,
+        "expanded_rate": 54.3273,
+        "participation_rate": 69.4987,
+        "absorption_rate": 38.4277,
+        "working_age_pop": 5343837.699
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 45.1681,
+        "expanded_rate": 54.7858,
+        "participation_rate": 69.2792,
+        "absorption_rate": 37.9871,
+        "working_age_pop": 5345895.6779
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 43.3498,
+        "expanded_rate": 53.0649,
+        "participation_rate": 69.967,
+        "absorption_rate": 39.6365,
+        "working_age_pop": 5347952.8146
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 41.7599,
+        "expanded_rate": 51.5225,
+        "participation_rate": 71.1366,
+        "absorption_rate": 41.43,
+        "working_age_pop": 5347554.5998
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 44.012,
+        "expanded_rate": 52.6294,
+        "participation_rate": 71.615,
+        "absorption_rate": 40.0959,
+        "working_age_pop": 5344735.2724
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 45.3948,
+        "expanded_rate": 53.5954,
+        "participation_rate": 73.0133,
+        "absorption_rate": 39.869,
+        "working_age_pop": 5341925.3753
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 46.7412,
+        "expanded_rate": 55.2692,
+        "participation_rate": 72.0252,
+        "absorption_rate": 38.3597,
+        "working_age_pop": 5339140.1452
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 45.5024,
+        "expanded_rate": 54.2162,
+        "participation_rate": 71.7208,
+        "absorption_rate": 39.0861,
+        "working_age_pop": 5333922.3457
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 43.1159,
+        "expanded_rate": 52.7649,
+        "participation_rate": 70.6801,
+        "absorption_rate": 40.2058,
+        "working_age_pop": 5326401.4928
+      }
+    ],
+    "30-34": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 27.036,
+        "expanded_rate": 35.6367,
+        "participation_rate": 77.3816,
+        "absorption_rate": 56.4607,
+        "working_age_pop": 4549758.4684
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 26.0154,
+        "expanded_rate": 34.8863,
+        "participation_rate": 76.9758,
+        "absorption_rate": 56.9502,
+        "working_age_pop": 4571190.2702
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 25.9711,
+        "expanded_rate": 34.2319,
+        "participation_rate": 77.6571,
+        "absorption_rate": 57.4887,
+        "working_age_pop": 4591687.4157
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 24.3056,
+        "expanded_rate": 33.2872,
+        "participation_rate": 77.2009,
+        "absorption_rate": 58.4368,
+        "working_age_pop": 4610828.7134
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 26.4831,
+        "expanded_rate": 35.0266,
+        "participation_rate": 77.2915,
+        "absorption_rate": 56.8223,
+        "working_age_pop": 4629945.1556
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 26.8179,
+        "expanded_rate": 36.0309,
+        "participation_rate": 76.0249,
+        "absorption_rate": 55.6366,
+        "working_age_pop": 4649142.3601
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 27.7936,
+        "expanded_rate": 36.1089,
+        "participation_rate": 77.9513,
+        "absorption_rate": 56.2858,
+        "working_age_pop": 4667881.8637
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 27.0816,
+        "expanded_rate": 35.2739,
+        "participation_rate": 77.7665,
+        "absorption_rate": 56.7061,
+        "working_age_pop": 4685858.3846
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 28.0135,
+        "expanded_rate": 35.6483,
+        "participation_rate": 79.1835,
+        "absorption_rate": 57.0014,
+        "working_age_pop": 4703826.9776
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 26.8313,
+        "expanded_rate": 35.1687,
+        "participation_rate": 77.6487,
+        "absorption_rate": 56.8145,
+        "working_age_pop": 4721786.6107
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 29.2944,
+        "expanded_rate": 37.5099,
+        "participation_rate": 78.317,
+        "absorption_rate": 55.3745,
+        "working_age_pop": 4739856.3876
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 28.6831,
+        "expanded_rate": 37.034,
+        "participation_rate": 77.1766,
+        "absorption_rate": 55.0399,
+        "working_age_pop": 4757644.9091
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 27.7861,
+        "expanded_rate": 36.4428,
+        "participation_rate": 77.3568,
+        "absorption_rate": 55.8624,
+        "working_age_pop": 4775423.7566
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 29.013,
+        "expanded_rate": 37.9497,
+        "participation_rate": 77.2116,
+        "absorption_rate": 54.8102,
+        "working_age_pop": 4793191.9219
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 29.4341,
+        "expanded_rate": 37.9754,
+        "participation_rate": 77.8134,
+        "absorption_rate": 54.9097,
+        "working_age_pop": 4811436.3107
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 27.831,
+        "expanded_rate": 36.9469,
+        "participation_rate": 77.0929,
+        "absorption_rate": 55.6372,
+        "working_age_pop": 4829762.1333
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 29.7876,
+        "expanded_rate": 38.9957,
+        "participation_rate": 76.3582,
+        "absorption_rate": 53.613,
+        "working_age_pop": 4848078.2816
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 30.225,
+        "expanded_rate": 38.816,
+        "participation_rate": 77.6624,
+        "absorption_rate": 54.1889,
+        "working_age_pop": 4866383.7076
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 30.9898,
+        "expanded_rate": 39.2072,
+        "participation_rate": 78.4896,
+        "absorption_rate": 54.1658,
+        "working_age_pop": 4885666.3069
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 29.8421,
+        "expanded_rate": 38.8487,
+        "participation_rate": 77.4345,
+        "absorption_rate": 54.3264,
+        "working_age_pop": 4905510.8059
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 32.4107,
+        "expanded_rate": 40.7945,
+        "participation_rate": 78.9139,
+        "absorption_rate": 53.3373,
+        "working_age_pop": 4925459.0804
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 24.8772,
+        "expanded_rate": 42.6374,
+        "participation_rate": 62.1903,
+        "absorption_rate": 46.7191,
+        "working_age_pop": 4945454.6372
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 32.7826,
+        "expanded_rate": 44.0042,
+        "participation_rate": 72.4824,
+        "absorption_rate": 48.7208,
+        "working_age_pop": 4966391.4018
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 35.5317,
+        "expanded_rate": 44.5135,
+        "participation_rate": 75.18,
+        "absorption_rate": 48.4672,
+        "working_age_pop": 4987873.7301
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 33.8814,
+        "expanded_rate": 43.6137,
+        "participation_rate": 74.2187,
+        "absorption_rate": 49.0724,
+        "working_age_pop": 5009497.559
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 37.6386,
+        "expanded_rate": 46.5627,
+        "participation_rate": 75.5853,
+        "absorption_rate": 47.136,
+        "working_age_pop": 5030969.3464
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 37.566,
+        "expanded_rate": 48.8623,
+        "participation_rate": 71.2972,
+        "absorption_rate": 44.5137,
+        "working_age_pop": 5052518.5911
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 37.8507,
+        "expanded_rate": 48.2441,
+        "participation_rate": 72.904,
+        "absorption_rate": 45.3093,
+        "working_age_pop": 5073530.2314
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 38.6957,
+        "expanded_rate": 49.3534,
+        "participation_rate": 71.4061,
+        "absorption_rate": 43.775,
+        "working_age_pop": 5094502.3046
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 37.5286,
+        "expanded_rate": 47.3078,
+        "participation_rate": 74.337,
+        "absorption_rate": 46.4393,
+        "working_age_pop": 5115505.7025
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 36.7551,
+        "expanded_rate": 46.7366,
+        "participation_rate": 73.2535,
+        "absorption_rate": 46.3292,
+        "working_age_pop": 5135858.679
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 35.3021,
+        "expanded_rate": 44.6891,
+        "participation_rate": 75.2593,
+        "absorption_rate": 48.6912,
+        "working_age_pop": 5155119.5256
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 36.5451,
+        "expanded_rate": 44.9406,
+        "participation_rate": 76.731,
+        "absorption_rate": 48.6896,
+        "working_age_pop": 5174359.8611
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 36.3622,
+        "expanded_rate": 45.2268,
+        "participation_rate": 75.9237,
+        "absorption_rate": 48.3162,
+        "working_age_pop": 5193578.6701
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 35.0114,
+        "expanded_rate": 43.5527,
+        "participation_rate": 76.6302,
+        "absorption_rate": 49.8009,
+        "working_age_pop": 5211567.7539
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 34.2829,
+        "expanded_rate": 42.819,
+        "participation_rate": 76.3398,
+        "absorption_rate": 50.1683,
+        "working_age_pop": 5227937.1863
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 36.1456,
+        "expanded_rate": 43.8923,
+        "participation_rate": 78.2169,
+        "absorption_rate": 49.9449,
+        "working_age_pop": 5244369.8047
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 36.8778,
+        "expanded_rate": 45.1278,
+        "participation_rate": 77.7372,
+        "absorption_rate": 49.0694,
+        "working_age_pop": 5260775.5349
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 35.548,
+        "expanded_rate": 44.5048,
+        "participation_rate": 76.8861,
+        "absorption_rate": 49.5547,
+        "working_age_pop": 5274867.9743
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 35.8575,
+        "expanded_rate": 45.1892,
+        "participation_rate": 76.0024,
+        "absorption_rate": 48.7498,
+        "working_age_pop": 5286436.7359
+      }
+    ],
+    "35-39": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 21.7727,
+        "expanded_rate": 29.9925,
+        "participation_rate": 78.9038,
+        "absorption_rate": 61.7243,
+        "working_age_pop": 3992020.3657
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 20.7195,
+        "expanded_rate": 28.3284,
+        "participation_rate": 79.5199,
+        "absorption_rate": 63.0438,
+        "working_age_pop": 4008147.6234
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 21.7611,
+        "expanded_rate": 28.5674,
+        "participation_rate": 80.6239,
+        "absorption_rate": 63.0793,
+        "working_age_pop": 4027759.2176
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 20.9902,
+        "expanded_rate": 27.9819,
+        "participation_rate": 80.785,
+        "absorption_rate": 63.8281,
+        "working_age_pop": 4050483.6004
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 22.7335,
+        "expanded_rate": 29.6159,
+        "participation_rate": 80.2341,
+        "absorption_rate": 61.9941,
+        "working_age_pop": 4073244.363
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 22.739,
+        "expanded_rate": 30.0472,
+        "participation_rate": 79.2888,
+        "absorption_rate": 61.2593,
+        "working_age_pop": 4096167.0965
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 23.3598,
+        "expanded_rate": 30.0046,
+        "participation_rate": 80.9844,
+        "absorption_rate": 62.0666,
+        "working_age_pop": 4121027.5491
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 23.1765,
+        "expanded_rate": 29.558,
+        "participation_rate": 80.6977,
+        "absorption_rate": 61.9948,
+        "working_age_pop": 4147428.3449
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 23.6751,
+        "expanded_rate": 29.8231,
+        "participation_rate": 81.6776,
+        "absorption_rate": 62.3404,
+        "working_age_pop": 4173919.9906
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 23.2983,
+        "expanded_rate": 29.6037,
+        "participation_rate": 81.6545,
+        "absorption_rate": 62.6304,
+        "working_age_pop": 4200500.4603
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 24.2423,
+        "expanded_rate": 30.9809,
+        "participation_rate": 81.6848,
+        "absorption_rate": 61.8825,
+        "working_age_pop": 4228096.5887
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 23.5083,
+        "expanded_rate": 30.9417,
+        "participation_rate": 80.394,
+        "absorption_rate": 61.4947,
+        "working_age_pop": 4256117.3024
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 22.4699,
+        "expanded_rate": 30.1472,
+        "participation_rate": 80.549,
+        "absorption_rate": 62.4497,
+        "working_age_pop": 4284236.2546
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 23.837,
+        "expanded_rate": 31.23,
+        "participation_rate": 80.2125,
+        "absorption_rate": 61.0923,
+        "working_age_pop": 4312451.3927
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 24.0677,
+        "expanded_rate": 31.6817,
+        "participation_rate": 79.7024,
+        "absorption_rate": 60.5198,
+        "working_age_pop": 4340370.0134
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 24.3869,
+        "expanded_rate": 31.3468,
+        "participation_rate": 80.764,
+        "absorption_rate": 61.0682,
+        "working_age_pop": 4367377.4198
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 24.1695,
+        "expanded_rate": 32.2497,
+        "participation_rate": 78.5873,
+        "absorption_rate": 59.5931,
+        "working_age_pop": 4394464.0999
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 24.9075,
+        "expanded_rate": 32.1226,
+        "participation_rate": 80.0209,
+        "absorption_rate": 60.0897,
+        "working_age_pop": 4421628.148
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 24.9538,
+        "expanded_rate": 32.0181,
+        "participation_rate": 80.7002,
+        "absorption_rate": 60.5625,
+        "working_age_pop": 4447233.887
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 24.3794,
+        "expanded_rate": 31.8566,
+        "participation_rate": 80.3637,
+        "absorption_rate": 60.7715,
+        "working_age_pop": 4470704.4644
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 26.2406,
+        "expanded_rate": 33.2882,
+        "participation_rate": 81.7378,
+        "absorption_rate": 60.2893,
+        "working_age_pop": 4494345.1008
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 21.1998,
+        "expanded_rate": 37.4291,
+        "participation_rate": 65.9944,
+        "absorption_rate": 52.0037,
+        "working_age_pop": 4518124.7353
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 27.8243,
+        "expanded_rate": 38.2723,
+        "participation_rate": 74.3397,
+        "absorption_rate": 53.6552,
+        "working_age_pop": 4540283.6922
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 28.8038,
+        "expanded_rate": 38.4467,
+        "participation_rate": 76.1994,
+        "absorption_rate": 54.2511,
+        "working_age_pop": 4560624.7901
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 28.4376,
+        "expanded_rate": 37.8601,
+        "participation_rate": 77.6632,
+        "absorption_rate": 55.5777,
+        "working_age_pop": 4581046.8072
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 31.9471,
+        "expanded_rate": 40.359,
+        "participation_rate": 77.0142,
+        "absorption_rate": 52.4104,
+        "working_age_pop": 4601499.4058
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 32.2778,
+        "expanded_rate": 42.5243,
+        "participation_rate": 75.3267,
+        "absorption_rate": 51.0129,
+        "working_age_pop": 4621593.962
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 32.9712,
+        "expanded_rate": 42.4724,
+        "participation_rate": 75.8144,
+        "absorption_rate": 50.8175,
+        "working_age_pop": 4640766.6821
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 32.3428,
+        "expanded_rate": 41.2768,
+        "participation_rate": 76.4605,
+        "absorption_rate": 51.731,
+        "working_age_pop": 4660042.6666
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 32.0874,
+        "expanded_rate": 41.1335,
+        "participation_rate": 76.8838,
+        "absorption_rate": 52.2139,
+        "working_age_pop": 4679325.0388
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 30.5127,
+        "expanded_rate": 39.2131,
+        "participation_rate": 77.7605,
+        "absorption_rate": 54.0337,
+        "working_age_pop": 4698287.0955
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 29.5826,
+        "expanded_rate": 37.8499,
+        "participation_rate": 77.9843,
+        "absorption_rate": 54.9145,
+        "working_age_pop": 4716515.357
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 29.3235,
+        "expanded_rate": 37.7163,
+        "participation_rate": 78.2994,
+        "absorption_rate": 55.3392,
+        "working_age_pop": 4734733.5218
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 30.3343,
+        "expanded_rate": 38.1023,
+        "participation_rate": 78.4314,
+        "absorption_rate": 54.6398,
+        "working_age_pop": 4752940.5454
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 30.6948,
+        "expanded_rate": 38.2465,
+        "participation_rate": 79.8076,
+        "absorption_rate": 55.3108,
+        "working_age_pop": 4770710.4988
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 28.9614,
+        "expanded_rate": 36.1729,
+        "participation_rate": 79.9524,
+        "absorption_rate": 56.7971,
+        "working_age_pop": 4787657.4263
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 28.971,
+        "expanded_rate": 37.2261,
+        "participation_rate": 78.5593,
+        "absorption_rate": 55.7999,
+        "working_age_pop": 4804682.5996
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 30.1294,
+        "expanded_rate": 38.2272,
+        "participation_rate": 79.4801,
+        "absorption_rate": 55.5332,
+        "working_age_pop": 4821692.6925
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 28.4552,
+        "expanded_rate": 37.7505,
+        "participation_rate": 78.2368,
+        "absorption_rate": 55.9744,
+        "working_age_pop": 4838802.9224
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 29.069,
+        "expanded_rate": 38.1806,
+        "participation_rate": 79.054,
+        "absorption_rate": 56.0738,
+        "working_age_pop": 4855737.2793
+      }
+    ],
+    "40-44": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 18.748,
+        "expanded_rate": 25.7826,
+        "participation_rate": 78.8234,
+        "absorption_rate": 64.0456,
+        "working_age_pop": 3556145.3604
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 17.092,
+        "expanded_rate": 24.1091,
+        "participation_rate": 78.9082,
+        "absorption_rate": 65.4212,
+        "working_age_pop": 3587520.451
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 17.3598,
+        "expanded_rate": 23.9786,
+        "participation_rate": 78.8963,
+        "absorption_rate": 65.2001,
+        "working_age_pop": 3614603.9487
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 16.7383,
+        "expanded_rate": 24.0276,
+        "participation_rate": 77.6125,
+        "absorption_rate": 64.6215,
+        "working_age_pop": 3636765.1325
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 17.4296,
+        "expanded_rate": 24.6955,
+        "participation_rate": 77.5461,
+        "absorption_rate": 64.0302,
+        "working_age_pop": 3658993.245
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 19.8179,
+        "expanded_rate": 26.8326,
+        "participation_rate": 78.1139,
+        "absorption_rate": 62.6334,
+        "working_age_pop": 3681411.1605
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 19.3744,
+        "expanded_rate": 26.384,
+        "participation_rate": 79.279,
+        "absorption_rate": 63.9192,
+        "working_age_pop": 3699871.7516
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 19.4414,
+        "expanded_rate": 25.8858,
+        "participation_rate": 80.904,
+        "absorption_rate": 65.1752,
+        "working_age_pop": 3714062.6611
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 20.0309,
+        "expanded_rate": 26.0961,
+        "participation_rate": 80.9675,
+        "absorption_rate": 64.749,
+        "working_age_pop": 3728288.0504
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 21.2609,
+        "expanded_rate": 27.0644,
+        "participation_rate": 81.7546,
+        "absorption_rate": 64.3728,
+        "working_age_pop": 3742546.889
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 21.0062,
+        "expanded_rate": 27.2644,
+        "participation_rate": 81.2761,
+        "absorption_rate": 64.203,
+        "working_age_pop": 3754928.5323
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 17.9368,
+        "expanded_rate": 25.1942,
+        "participation_rate": 79.7223,
+        "absorption_rate": 65.4227,
+        "working_age_pop": 3765161.6965
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 19.1724,
+        "expanded_rate": 26.0302,
+        "participation_rate": 81.2351,
+        "absorption_rate": 65.6604,
+        "working_age_pop": 3775416.8159
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 18.3726,
+        "expanded_rate": 25.5165,
+        "participation_rate": 81.2899,
+        "absorption_rate": 66.3548,
+        "working_age_pop": 3785693.1072
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 19.593,
+        "expanded_rate": 26.6078,
+        "participation_rate": 81.0135,
+        "absorption_rate": 65.1405,
+        "working_age_pop": 3796860.1931
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 19.1865,
+        "expanded_rate": 26.5895,
+        "participation_rate": 80.5678,
+        "absorption_rate": 65.1097,
+        "working_age_pop": 3808671.3758
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 18.9988,
+        "expanded_rate": 26.3018,
+        "participation_rate": 79.8627,
+        "absorption_rate": 64.6897,
+        "working_age_pop": 3820499.2113
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 21.4406,
+        "expanded_rate": 28.3338,
+        "participation_rate": 80.7381,
+        "absorption_rate": 63.4274,
+        "working_age_pop": 3832342.8611
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 20.5609,
+        "expanded_rate": 26.8194,
+        "participation_rate": 81.1625,
+        "absorption_rate": 64.4748,
+        "working_age_pop": 3847100.7601
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 21.45,
+        "expanded_rate": 28.6735,
+        "participation_rate": 79.9213,
+        "absorption_rate": 62.7782,
+        "working_age_pop": 3864455.5298
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 21.3271,
+        "expanded_rate": 29.3552,
+        "participation_rate": 79.1213,
+        "absorption_rate": 62.247,
+        "working_age_pop": 3881933.2884
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 17.1854,
+        "expanded_rate": 33.0753,
+        "participation_rate": 66.3028,
+        "absorption_rate": 54.9084,
+        "working_age_pop": 3899474.5367
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 24.0137,
+        "expanded_rate": 34.7908,
+        "participation_rate": 74.3206,
+        "absorption_rate": 56.4735,
+        "working_age_pop": 3919936.4912
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 25.8794,
+        "expanded_rate": 33.6247,
+        "participation_rate": 78.2089,
+        "absorption_rate": 57.9689,
+        "working_age_pop": 3943036.1451
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 25.4175,
+        "expanded_rate": 33.7666,
+        "participation_rate": 77.8627,
+        "absorption_rate": 58.072,
+        "working_age_pop": 3966280.6116
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 26.449,
+        "expanded_rate": 34.7553,
+        "participation_rate": 78.4715,
+        "absorption_rate": 57.7165,
+        "working_age_pop": 3989531.1523
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 25.4266,
+        "expanded_rate": 35.1157,
+        "participation_rate": 76.2754,
+        "absorption_rate": 56.8811,
+        "working_age_pop": 4014980.0384
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 26.6691,
+        "expanded_rate": 35.3885,
+        "participation_rate": 77.827,
+        "absorption_rate": 57.0713,
+        "working_age_pop": 4041974.6246
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 25.9989,
+        "expanded_rate": 35.0842,
+        "participation_rate": 77.3052,
+        "absorption_rate": 57.2067,
+        "working_age_pop": 4069131.7668
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 25.4957,
+        "expanded_rate": 33.8963,
+        "participation_rate": 78.7382,
+        "absorption_rate": 58.6634,
+        "working_age_pop": 4096384.2299
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 25.0289,
+        "expanded_rate": 33.9002,
+        "participation_rate": 78.7439,
+        "absorption_rate": 59.0352,
+        "working_age_pop": 4124480.2549
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 25.3434,
+        "expanded_rate": 33.7372,
+        "participation_rate": 78.2042,
+        "absorption_rate": 58.3846,
+        "working_age_pop": 4152816.5586
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 26.208,
+        "expanded_rate": 34.1328,
+        "participation_rate": 78.6599,
+        "absorption_rate": 58.0447,
+        "working_age_pop": 4181264.3702
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 25.9307,
+        "expanded_rate": 33.6413,
+        "participation_rate": 79.2902,
+        "absorption_rate": 58.7297,
+        "working_age_pop": 4209821.6319
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 27.1022,
+        "expanded_rate": 34.8791,
+        "participation_rate": 79.6416,
+        "absorption_rate": 58.057,
+        "working_age_pop": 4237507.3389
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 26.3578,
+        "expanded_rate": 33.9402,
+        "participation_rate": 78.9957,
+        "absorption_rate": 58.1742,
+        "working_age_pop": 4263703.0618
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 27.6443,
+        "expanded_rate": 34.7206,
+        "participation_rate": 80.428,
+        "absorption_rate": 58.1943,
+        "working_age_pop": 4290122.7487
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 27.1339,
+        "expanded_rate": 34.9112,
+        "participation_rate": 79.1935,
+        "absorption_rate": 57.7052,
+        "working_age_pop": 4316622.0292
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 25.3959,
+        "expanded_rate": 33.5965,
+        "participation_rate": 80.1126,
+        "absorption_rate": 59.7673,
+        "working_age_pop": 4340842.3933
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 25.1778,
+        "expanded_rate": 33.1708,
+        "participation_rate": 79.9878,
+        "absorption_rate": 59.8487,
+        "working_age_pop": 4362376.9371
+      }
+    ],
+    "45-49": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 16.4424,
+        "expanded_rate": 23.2109,
+        "participation_rate": 75.4605,
+        "absorption_rate": 63.053,
+        "working_age_pop": 2720381.857
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 15.8454,
+        "expanded_rate": 23.328,
+        "participation_rate": 74.4235,
+        "absorption_rate": 62.6307,
+        "working_age_pop": 2742109.6261
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 15.3292,
+        "expanded_rate": 21.9135,
+        "participation_rate": 76.2155,
+        "absorption_rate": 64.5323,
+        "working_age_pop": 2768590.8689
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 14.2371,
+        "expanded_rate": 20.2083,
+        "participation_rate": 77.1257,
+        "absorption_rate": 66.1452,
+        "working_age_pop": 2799425.1575
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 15.7409,
+        "expanded_rate": 22.4671,
+        "participation_rate": 76.3767,
+        "absorption_rate": 64.3544,
+        "working_age_pop": 2830540.7043
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 15.0283,
+        "expanded_rate": 22.8347,
+        "participation_rate": 74.6716,
+        "absorption_rate": 63.4498,
+        "working_age_pop": 2862111.3582
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 16.2519,
+        "expanded_rate": 23.7572,
+        "participation_rate": 76.5558,
+        "absorption_rate": 64.114,
+        "working_age_pop": 2897101.6167
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 16.3732,
+        "expanded_rate": 23.6561,
+        "participation_rate": 75.8206,
+        "absorption_rate": 63.4064,
+        "working_age_pop": 2935066.9521
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 17.6845,
+        "expanded_rate": 24.4558,
+        "participation_rate": 77.6363,
+        "absorption_rate": 63.9066,
+        "working_age_pop": 2973552.1003
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 15.8037,
+        "expanded_rate": 22.5722,
+        "participation_rate": 76.7218,
+        "absorption_rate": 64.5969,
+        "working_age_pop": 3012556.796
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 16.9818,
+        "expanded_rate": 23.9037,
+        "participation_rate": 77.0378,
+        "absorption_rate": 63.9554,
+        "working_age_pop": 3052851.4581
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 16.895,
+        "expanded_rate": 24.7935,
+        "participation_rate": 75.8819,
+        "absorption_rate": 63.0616,
+        "working_age_pop": 3093597.3558
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 17.1363,
+        "expanded_rate": 24.7623,
+        "participation_rate": 77.6058,
+        "absorption_rate": 64.307,
+        "working_age_pop": 3134911.349
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 17.046,
+        "expanded_rate": 24.4379,
+        "participation_rate": 77.8582,
+        "absorption_rate": 64.5865,
+        "working_age_pop": 3176793.0511
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 17.2753,
+        "expanded_rate": 25.2719,
+        "participation_rate": 77.1509,
+        "absorption_rate": 63.8229,
+        "working_age_pop": 3217062.4141
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 17.0543,
+        "expanded_rate": 24.3453,
+        "participation_rate": 77.8056,
+        "absorption_rate": 64.5364,
+        "working_age_pop": 3254754.2151
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 17.409,
+        "expanded_rate": 26.009,
+        "participation_rate": 77.3662,
+        "absorption_rate": 63.8976,
+        "working_age_pop": 3292882.6779
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 18.7405,
+        "expanded_rate": 26.5244,
+        "participation_rate": 78.0501,
+        "absorption_rate": 63.4231,
+        "working_age_pop": 3331446.1275
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 19.343,
+        "expanded_rate": 26.691,
+        "participation_rate": 78.6659,
+        "absorption_rate": 63.4495,
+        "working_age_pop": 3366354.1585
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 18.647,
+        "expanded_rate": 26.2794,
+        "participation_rate": 78.2224,
+        "absorption_rate": 63.6362,
+        "working_age_pop": 3396714.8584
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 19.0747,
+        "expanded_rate": 26.2725,
+        "participation_rate": 78.7126,
+        "absorption_rate": 63.6984,
+        "working_age_pop": 3427483.8901
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 15.3288,
+        "expanded_rate": 29.959,
+        "participation_rate": 66.7444,
+        "absorption_rate": 56.5132,
+        "working_age_pop": 3458463.4656
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 20.5035,
+        "expanded_rate": 31.4084,
+        "participation_rate": 72.6317,
+        "absorption_rate": 57.7397,
+        "working_age_pop": 3485048.8212
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 20.4835,
+        "expanded_rate": 29.0685,
+        "participation_rate": 75.6368,
+        "absorption_rate": 60.1437,
+        "working_age_pop": 3506661.81
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 20.9078,
+        "expanded_rate": 29.4172,
+        "participation_rate": 75.6885,
+        "absorption_rate": 59.8637,
+        "working_age_pop": 3528366.613
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 23.0305,
+        "expanded_rate": 30.9075,
+        "participation_rate": 76.5723,
+        "absorption_rate": 58.9373,
+        "working_age_pop": 3550165.2063
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 24.3949,
+        "expanded_rate": 33.8779,
+        "participation_rate": 73.6913,
+        "absorption_rate": 55.7143,
+        "working_age_pop": 3568375.7269
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 25.0901,
+        "expanded_rate": 33.8983,
+        "participation_rate": 74.8265,
+        "absorption_rate": 56.0525,
+        "working_age_pop": 3582692.0561
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 23.068,
+        "expanded_rate": 31.999,
+        "participation_rate": 75.0807,
+        "absorption_rate": 57.7611,
+        "working_age_pop": 3597002.9925
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 23.7083,
+        "expanded_rate": 32.1816,
+        "participation_rate": 76.1095,
+        "absorption_rate": 58.0653,
+        "working_age_pop": 3611348.1258
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 21.8838,
+        "expanded_rate": 31.0825,
+        "participation_rate": 75.2395,
+        "absorption_rate": 58.7742,
+        "working_age_pop": 3623789.6442
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 21.7869,
+        "expanded_rate": 30.4988,
+        "participation_rate": 76.1785,
+        "absorption_rate": 59.5816,
+        "working_age_pop": 3634053.3821
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 20.7495,
+        "expanded_rate": 29.4063,
+        "participation_rate": 75.6994,
+        "absorption_rate": 59.9921,
+        "working_age_pop": 3644337.4123
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 22.5703,
+        "expanded_rate": 31.321,
+        "participation_rate": 75.6534,
+        "absorption_rate": 58.5783,
+        "working_age_pop": 3654640.9654
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 21.493,
+        "expanded_rate": 30.1878,
+        "participation_rate": 76.281,
+        "absorption_rate": 59.8859,
+        "working_age_pop": 3665418.0939
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 22.3826,
+        "expanded_rate": 30.5834,
+        "participation_rate": 76.106,
+        "absorption_rate": 59.0715,
+        "working_age_pop": 3676431.5765
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 22.1274,
+        "expanded_rate": 30.4991,
+        "participation_rate": 76.4408,
+        "absorption_rate": 59.5265,
+        "working_age_pop": 3687520.9116
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 22.0628,
+        "expanded_rate": 29.9556,
+        "participation_rate": 77.0989,
+        "absorption_rate": 60.0887,
+        "working_age_pop": 3698625.3381
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 21.439,
+        "expanded_rate": 30.0879,
+        "participation_rate": 76.6913,
+        "absorption_rate": 60.2495,
+        "working_age_pop": 3712162.7802
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 20.9785,
+        "expanded_rate": 29.7626,
+        "participation_rate": 77.0235,
+        "absorption_rate": 60.8652,
+        "working_age_pop": 3727900.9841
+      }
+    ],
+    "50-54": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 13.207,
+        "expanded_rate": 21.521,
+        "participation_rate": 66.9252,
+        "absorption_rate": 58.0864,
+        "working_age_pop": 2380025.9949
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 11.8662,
+        "expanded_rate": 19.6527,
+        "participation_rate": 66.3359,
+        "absorption_rate": 58.4644,
+        "working_age_pop": 2390128.4422
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 12.4019,
+        "expanded_rate": 19.7225,
+        "participation_rate": 66.582,
+        "absorption_rate": 58.3246,
+        "working_age_pop": 2399533.9222
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 11.6703,
+        "expanded_rate": 18.5159,
+        "participation_rate": 67.491,
+        "absorption_rate": 59.6146,
+        "working_age_pop": 2408047.0103
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 15.2005,
+        "expanded_rate": 21.5341,
+        "participation_rate": 68.2529,
+        "absorption_rate": 57.8781,
+        "working_age_pop": 2416541.7981
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 13.0717,
+        "expanded_rate": 19.9553,
+        "participation_rate": 69.4071,
+        "absorption_rate": 60.3344,
+        "working_age_pop": 2425065.2308
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 12.411,
+        "expanded_rate": 20.8475,
+        "participation_rate": 68.7828,
+        "absorption_rate": 60.2462,
+        "working_age_pop": 2432954.8735
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 13.4144,
+        "expanded_rate": 20.8693,
+        "participation_rate": 68.7195,
+        "absorption_rate": 59.5012,
+        "working_age_pop": 2440084.3091
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 14.8965,
+        "expanded_rate": 21.7767,
+        "participation_rate": 71.6802,
+        "absorption_rate": 61.0024,
+        "working_age_pop": 2447201.4844
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 14.8671,
+        "expanded_rate": 22.1027,
+        "participation_rate": 70.5599,
+        "absorption_rate": 60.0697,
+        "working_age_pop": 2454306.0645
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 15.1871,
+        "expanded_rate": 22.1445,
+        "participation_rate": 70.5781,
+        "absorption_rate": 59.8594,
+        "working_age_pop": 2462159.332
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 13.7902,
+        "expanded_rate": 21.4442,
+        "participation_rate": 70.1398,
+        "absorption_rate": 60.4674,
+        "working_age_pop": 2470592.0584
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 14.5739,
+        "expanded_rate": 22.5012,
+        "participation_rate": 69.5155,
+        "absorption_rate": 59.3844,
+        "working_age_pop": 2479015.4682
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 14.5076,
+        "expanded_rate": 23.0921,
+        "participation_rate": 68.6407,
+        "absorption_rate": 58.6825,
+        "working_age_pop": 2487429.1205
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 14.3331,
+        "expanded_rate": 22.4497,
+        "participation_rate": 70.8517,
+        "absorption_rate": 60.6964,
+        "working_age_pop": 2498542.6533
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 12.075,
+        "expanded_rate": 20.9275,
+        "participation_rate": 71.0849,
+        "absorption_rate": 62.5014,
+        "working_age_pop": 2512134.439
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 13.1197,
+        "expanded_rate": 21.6085,
+        "participation_rate": 71.1948,
+        "absorption_rate": 61.8542,
+        "working_age_pop": 2525749.944
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 14.8835,
+        "expanded_rate": 22.4221,
+        "participation_rate": 71.6405,
+        "absorption_rate": 60.9778,
+        "working_age_pop": 2539388.2186
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 14.062,
+        "expanded_rate": 21.9235,
+        "participation_rate": 71.2695,
+        "absorption_rate": 61.2476,
+        "working_age_pop": 2556779.6853
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 15.9426,
+        "expanded_rate": 23.7058,
+        "participation_rate": 70.7869,
+        "absorption_rate": 59.5016,
+        "working_age_pop": 2577616.6111
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 15.2752,
+        "expanded_rate": 22.7623,
+        "participation_rate": 71.0362,
+        "absorption_rate": 60.1852,
+        "working_age_pop": 2598694.543
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 12.6105,
+        "expanded_rate": 26.6443,
+        "participation_rate": 62.0941,
+        "absorption_rate": 54.2637,
+        "working_age_pop": 2619850.6429
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 17.0992,
+        "expanded_rate": 27.8301,
+        "participation_rate": 66.7263,
+        "absorption_rate": 55.3166,
+        "working_age_pop": 2645359.1777
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 17.6534,
+        "expanded_rate": 26.0855,
+        "participation_rate": 70.2443,
+        "absorption_rate": 57.8438,
+        "working_age_pop": 2674833.4783
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 18.6017,
+        "expanded_rate": 28.2155,
+        "participation_rate": 68.8935,
+        "absorption_rate": 56.0781,
+        "working_age_pop": 2704583.5505
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 18.1799,
+        "expanded_rate": 27.0678,
+        "participation_rate": 69.4881,
+        "absorption_rate": 56.8552,
+        "working_age_pop": 2734642.9854
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 18.4423,
+        "expanded_rate": 28.3342,
+        "participation_rate": 68.5791,
+        "absorption_rate": 55.9315,
+        "working_age_pop": 2768216.8898
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 19.5447,
+        "expanded_rate": 28.7459,
+        "participation_rate": 69.3838,
+        "absorption_rate": 55.823,
+        "working_age_pop": 2804735.7048
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 19.9836,
+        "expanded_rate": 29.4695,
+        "participation_rate": 68.6617,
+        "absorption_rate": 54.9406,
+        "working_age_pop": 2841689.6712
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 18.4171,
+        "expanded_rate": 27.917,
+        "participation_rate": 70.4936,
+        "absorption_rate": 57.5107,
+        "working_age_pop": 2879158.8315
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 18.6244,
+        "expanded_rate": 27.6324,
+        "participation_rate": 71.3783,
+        "absorption_rate": 58.0845,
+        "working_age_pop": 2917893.5577
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 18.2166,
+        "expanded_rate": 28.2502,
+        "participation_rate": 69.6267,
+        "absorption_rate": 56.9431,
+        "working_age_pop": 2957091.5564
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 16.3013,
+        "expanded_rate": 25.7572,
+        "participation_rate": 70.3689,
+        "absorption_rate": 58.8979,
+        "working_age_pop": 2996843.2653
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 16.522,
+        "expanded_rate": 25.0328,
+        "participation_rate": 71.6648,
+        "absorption_rate": 59.8243,
+        "working_age_pop": 3037148.396
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 17.5616,
+        "expanded_rate": 26.7549,
+        "participation_rate": 71.8209,
+        "absorption_rate": 59.208,
+        "working_age_pop": 3075751.1281
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 17.97,
+        "expanded_rate": 26.5522,
+        "participation_rate": 71.1486,
+        "absorption_rate": 58.3632,
+        "working_age_pop": 3111718.7506
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 19.1213,
+        "expanded_rate": 28.2911,
+        "participation_rate": 71.2494,
+        "absorption_rate": 57.6256,
+        "working_age_pop": 3148305.4318
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 19.0486,
+        "expanded_rate": 28.3866,
+        "participation_rate": 71.4417,
+        "absorption_rate": 57.833,
+        "working_age_pop": 3185314.7786
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 17.9027,
+        "expanded_rate": 27.3631,
+        "participation_rate": 70.6943,
+        "absorption_rate": 58.0381,
+        "working_age_pop": 3218556.4017
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 20.1043,
+        "expanded_rate": 29.3723,
+        "participation_rate": 72.4391,
+        "absorption_rate": 57.8757,
+        "working_age_pop": 3247380.9234
+      }
+    ],
+    "55-59": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 9.705,
+        "expanded_rate": 17.5628,
+        "participation_rate": 55.5917,
+        "absorption_rate": 50.1965,
+        "working_age_pop": 1964855.9086
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 9.9821,
+        "expanded_rate": 18.3255,
+        "participation_rate": 54.3641,
+        "absorption_rate": 48.9374,
+        "working_age_pop": 1981853.2114
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 11.5428,
+        "expanded_rate": 17.5217,
+        "participation_rate": 56.4181,
+        "absorption_rate": 49.9059,
+        "working_age_pop": 1998413.1617
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 10.1009,
+        "expanded_rate": 17.3404,
+        "participation_rate": 55.4777,
+        "absorption_rate": 49.874,
+        "working_age_pop": 2014194.9271
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 11.2437,
+        "expanded_rate": 18.3394,
+        "participation_rate": 55.0436,
+        "absorption_rate": 48.8546,
+        "working_age_pop": 2030019.2147
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 11.7764,
+        "expanded_rate": 19.5715,
+        "participation_rate": 55.8654,
+        "absorption_rate": 49.2864,
+        "working_age_pop": 2045973.6341
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 10.6542,
+        "expanded_rate": 18.8745,
+        "participation_rate": 55.5893,
+        "absorption_rate": 49.6668,
+        "working_age_pop": 2061385.9812
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 9.8953,
+        "expanded_rate": 17.7155,
+        "participation_rate": 57.1505,
+        "absorption_rate": 51.4952,
+        "working_age_pop": 2076007.101
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 12.162,
+        "expanded_rate": 19.828,
+        "participation_rate": 58.93,
+        "absorption_rate": 51.763,
+        "working_age_pop": 2090685.0171
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 11.3076,
+        "expanded_rate": 19.3673,
+        "participation_rate": 57.925,
+        "absorption_rate": 51.3751,
+        "working_age_pop": 2105418.692
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 12.4746,
+        "expanded_rate": 19.6136,
+        "participation_rate": 58.5365,
+        "absorption_rate": 51.2343,
+        "working_age_pop": 2119323.9563
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 10.4527,
+        "expanded_rate": 18.2357,
+        "participation_rate": 58.3827,
+        "absorption_rate": 52.2801,
+        "working_age_pop": 2132088.9697
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 10.4515,
+        "expanded_rate": 17.8806,
+        "participation_rate": 58.8213,
+        "absorption_rate": 52.6736,
+        "working_age_pop": 2144891.4768
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 11.8859,
+        "expanded_rate": 19.5697,
+        "participation_rate": 58.1354,
+        "absorption_rate": 51.2255,
+        "working_age_pop": 2157730.5078
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 12.2193,
+        "expanded_rate": 20.2044,
+        "participation_rate": 58.492,
+        "absorption_rate": 51.3447,
+        "working_age_pop": 2169903.7965
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 12.4597,
+        "expanded_rate": 20.7094,
+        "participation_rate": 58.7262,
+        "absorption_rate": 51.4091,
+        "working_age_pop": 2181138.828
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 11.7137,
+        "expanded_rate": 19.9101,
+        "participation_rate": 57.3049,
+        "absorption_rate": 50.5923,
+        "working_age_pop": 2192395.233
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 12.7512,
+        "expanded_rate": 20.8352,
+        "participation_rate": 58.9192,
+        "absorption_rate": 51.4063,
+        "working_age_pop": 2203672.1751
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 11.9904,
+        "expanded_rate": 21.1399,
+        "participation_rate": 57.0542,
+        "absorption_rate": 50.2132,
+        "working_age_pop": 2214417.5068
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 11.28,
+        "expanded_rate": 19.9959,
+        "participation_rate": 58.426,
+        "absorption_rate": 51.8355,
+        "working_age_pop": 2224390.7449
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 12.5455,
+        "expanded_rate": 20.8405,
+        "participation_rate": 58.6531,
+        "absorption_rate": 51.2948,
+        "working_age_pop": 2234426.5379
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 10.9702,
+        "expanded_rate": 26.3572,
+        "participation_rate": 50.7538,
+        "absorption_rate": 45.186,
+        "working_age_pop": 2244418.7073
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 15.469,
+        "expanded_rate": 26.2941,
+        "participation_rate": 55.4497,
+        "absorption_rate": 46.8722,
+        "working_age_pop": 2253667.4459
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 15.167,
+        "expanded_rate": 24.8425,
+        "participation_rate": 57.265,
+        "absorption_rate": 48.5796,
+        "working_age_pop": 2261963.7014
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 15.0958,
+        "expanded_rate": 26.389,
+        "participation_rate": 56.7458,
+        "absorption_rate": 48.1795,
+        "working_age_pop": 2270184.8676
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 14.9329,
+        "expanded_rate": 25.7701,
+        "participation_rate": 57.0615,
+        "absorption_rate": 48.5406,
+        "working_age_pop": 2278419.7086
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 15.5599,
+        "expanded_rate": 28.0185,
+        "participation_rate": 53.9165,
+        "absorption_rate": 45.5272,
+        "working_age_pop": 2286147.9545
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 13.8747,
+        "expanded_rate": 25.7188,
+        "participation_rate": 54.3813,
+        "absorption_rate": 46.8361,
+        "working_age_pop": 2293311.938
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 14.0596,
+        "expanded_rate": 24.8252,
+        "participation_rate": 53.3799,
+        "absorption_rate": 45.8749,
+        "working_age_pop": 2300398.9014
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 15.1556,
+        "expanded_rate": 25.2514,
+        "participation_rate": 56.1315,
+        "absorption_rate": 47.6244,
+        "working_age_pop": 2307466.2426
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 15.9679,
+        "expanded_rate": 25.2809,
+        "participation_rate": 54.7405,
+        "absorption_rate": 45.9995,
+        "working_age_pop": 2315320.0135
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 16.4983,
+        "expanded_rate": 26.4944,
+        "participation_rate": 54.5345,
+        "absorption_rate": 45.5372,
+        "working_age_pop": 2323790.9421
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 13.2757,
+        "expanded_rate": 24.1702,
+        "participation_rate": 55.7095,
+        "absorption_rate": 48.3137,
+        "working_age_pop": 2332254.2535
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 13.6316,
+        "expanded_rate": 23.8591,
+        "participation_rate": 55.8142,
+        "absorption_rate": 48.2059,
+        "working_age_pop": 2340709.4912
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 13.4854,
+        "expanded_rate": 23.0988,
+        "participation_rate": 57.9032,
+        "absorption_rate": 50.0948,
+        "working_age_pop": 2351606.5474
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 14.1649,
+        "expanded_rate": 24.1609,
+        "participation_rate": 56.9914,
+        "absorption_rate": 48.9186,
+        "working_age_pop": 2364728.5424
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 14.1154,
+        "expanded_rate": 23.0803,
+        "participation_rate": 59.8639,
+        "absorption_rate": 51.4138,
+        "working_age_pop": 2377947.6677
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 15.0697,
+        "expanded_rate": 24.0494,
+        "participation_rate": 59.7587,
+        "absorption_rate": 50.7532,
+        "working_age_pop": 2391191.564
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 12.4589,
+        "expanded_rate": 22.7522,
+        "participation_rate": 60.0498,
+        "absorption_rate": 52.5683,
+        "working_age_pop": 2407857.6013
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 13.3583,
+        "expanded_rate": 23.5873,
+        "participation_rate": 60.8555,
+        "absorption_rate": 52.7263,
+        "working_age_pop": 2427723.646
+      }
+    ],
+    "60-64": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 5.6894,
+        "expanded_rate": 12.9172,
+        "participation_rate": 28.2783,
+        "absorption_rate": 26.6694,
+        "working_age_pop": 1478800.9336
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 2.8499,
+        "expanded_rate": 7.6682,
+        "participation_rate": 28.4566,
+        "absorption_rate": 27.6457,
+        "working_age_pop": 1490452.8553
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 6.4101,
+        "expanded_rate": 10.4354,
+        "participation_rate": 28.149,
+        "absorption_rate": 26.3446,
+        "working_age_pop": 1503226.3071
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 2.724,
+        "expanded_rate": 6.5076,
+        "participation_rate": 28.3981,
+        "absorption_rate": 27.6245,
+        "working_age_pop": 1516870.8709
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 5.0147,
+        "expanded_rate": 10.2298,
+        "participation_rate": 27.4708,
+        "absorption_rate": 26.0932,
+        "working_age_pop": 1530564.574
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 3.3387,
+        "expanded_rate": 8.5519,
+        "participation_rate": 26.0868,
+        "absorption_rate": 25.2158,
+        "working_age_pop": 1544383.3708
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 4.4499,
+        "expanded_rate": 11.9936,
+        "participation_rate": 26.9891,
+        "absorption_rate": 25.7881,
+        "working_age_pop": 1559301.3626
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 3.0714,
+        "expanded_rate": 9.5849,
+        "participation_rate": 26.7204,
+        "absorption_rate": 25.8997,
+        "working_age_pop": 1575089.3768
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 6.0664,
+        "expanded_rate": 11.9183,
+        "participation_rate": 29.4463,
+        "absorption_rate": 27.66,
+        "working_age_pop": 1590971.6295
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 3.3808,
+        "expanded_rate": 8.3781,
+        "participation_rate": 27.3515,
+        "absorption_rate": 26.4268,
+        "working_age_pop": 1606947.2935
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 3.4533,
+        "expanded_rate": 8.3849,
+        "participation_rate": 29.3266,
+        "absorption_rate": 28.3139,
+        "working_age_pop": 1623460.5366
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 2.2005,
+        "expanded_rate": 5.6637,
+        "participation_rate": 27.1987,
+        "absorption_rate": 26.6002,
+        "working_age_pop": 1640157.1771
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 4.6611,
+        "expanded_rate": 9.2751,
+        "participation_rate": 29.0108,
+        "absorption_rate": 27.6586,
+        "working_age_pop": 1656952.4599
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 4.0087,
+        "expanded_rate": 9.3502,
+        "participation_rate": 28.3586,
+        "absorption_rate": 27.2218,
+        "working_age_pop": 1673845.5062
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 3.126,
+        "expanded_rate": 8.4362,
+        "participation_rate": 27.4629,
+        "absorption_rate": 26.6044,
+        "working_age_pop": 1690910.0006
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 3.4299,
+        "expanded_rate": 8.8059,
+        "participation_rate": 27.3817,
+        "absorption_rate": 26.4425,
+        "working_age_pop": 1707775.7605
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 5.7755,
+        "expanded_rate": 10.51,
+        "participation_rate": 26.5194,
+        "absorption_rate": 24.9878,
+        "working_age_pop": 1724737.8536
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 4.4529,
+        "expanded_rate": 9.6477,
+        "participation_rate": 28.0187,
+        "absorption_rate": 26.771,
+        "working_age_pop": 1741795.3701
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 4.6717,
+        "expanded_rate": 8.9378,
+        "participation_rate": 28.7887,
+        "absorption_rate": 27.4438,
+        "working_age_pop": 1758516.811
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 3.5263,
+        "expanded_rate": 8.4515,
+        "participation_rate": 27.0384,
+        "absorption_rate": 26.0849,
+        "working_age_pop": 1774531.131
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 3.0635,
+        "expanded_rate": 8.3445,
+        "participation_rate": 27.2149,
+        "absorption_rate": 26.3812,
+        "working_age_pop": 1790715.6095
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 4.6852,
+        "expanded_rate": 16.902,
+        "participation_rate": 23.0803,
+        "absorption_rate": 21.999,
+        "working_age_pop": 1806977.9122
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 4.5611,
+        "expanded_rate": 12.1817,
+        "participation_rate": 24.8935,
+        "absorption_rate": 23.7581,
+        "working_age_pop": 1822703.6922
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 4.909,
+        "expanded_rate": 12.1891,
+        "participation_rate": 24.8702,
+        "absorption_rate": 23.6493,
+        "working_age_pop": 1837649.6003
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 7.4544,
+        "expanded_rate": 14.0271,
+        "participation_rate": 24.3743,
+        "absorption_rate": 22.5573,
+        "working_age_pop": 1852634.7563
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 5.2139,
+        "expanded_rate": 13.1173,
+        "participation_rate": 24.1232,
+        "absorption_rate": 22.8654,
+        "working_age_pop": 1867716.3691
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 4.2689,
+        "expanded_rate": 12.9444,
+        "participation_rate": 21.7426,
+        "absorption_rate": 20.8145,
+        "working_age_pop": 1882333.4043
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 2.9747,
+        "expanded_rate": 9.1239,
+        "participation_rate": 19.8148,
+        "absorption_rate": 19.2254,
+        "working_age_pop": 1896151.7065
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 6.4809,
+        "expanded_rate": 12.3828,
+        "participation_rate": 20.756,
+        "absorption_rate": 19.4108,
+        "working_age_pop": 1910038.7148
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 5.7431,
+        "expanded_rate": 11.2073,
+        "participation_rate": 21.131,
+        "absorption_rate": 19.9174,
+        "working_age_pop": 1923975.6678
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 4.8164,
+        "expanded_rate": 10.1146,
+        "participation_rate": 21.5198,
+        "absorption_rate": 20.4833,
+        "working_age_pop": 1937328.0917
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 4.1915,
+        "expanded_rate": 10.0068,
+        "participation_rate": 22.5686,
+        "absorption_rate": 21.6226,
+        "working_age_pop": 1949799.2486
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 3.7179,
+        "expanded_rate": 9.875,
+        "participation_rate": 23.6933,
+        "absorption_rate": 22.8124,
+        "working_age_pop": 1962313.5352
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 3.4662,
+        "expanded_rate": 8.5959,
+        "participation_rate": 24.4736,
+        "absorption_rate": 23.6253,
+        "working_age_pop": 1974870.005
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 3.969,
+        "expanded_rate": 9.519,
+        "participation_rate": 25.7378,
+        "absorption_rate": 24.7163,
+        "working_age_pop": 1986800.0905
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 4.467,
+        "expanded_rate": 10.8336,
+        "participation_rate": 26.984,
+        "absorption_rate": 25.7787,
+        "working_age_pop": 1997835.5603
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 5.7507,
+        "expanded_rate": 13.2095,
+        "participation_rate": 25.2878,
+        "absorption_rate": 23.8336,
+        "working_age_pop": 2008957.8987
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 5.2602,
+        "expanded_rate": 10.3003,
+        "participation_rate": 25.4605,
+        "absorption_rate": 24.1213,
+        "working_age_pop": 2020106.2129
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 5.1462,
+        "expanded_rate": 10.1271,
+        "participation_rate": 25.3672,
+        "absorption_rate": 24.0617,
+        "working_age_pop": 2030717.3877
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 5.9186,
+        "expanded_rate": 9.6924,
+        "participation_rate": 25.7641,
+        "absorption_rate": 24.2392,
+        "working_age_pop": 2040614.3626
+      }
+    ],
+    "65-69": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 3.6853,
+        "expanded_rate": 10.9677,
+        "participation_rate": 11.3144,
+        "absorption_rate": 10.8974,
+        "working_age_pop": 1199809.729
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 3.1195,
+        "expanded_rate": 6.8422,
+        "participation_rate": 10.5074,
+        "absorption_rate": 10.1797,
+        "working_age_pop": 1210714.898
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 4.4837,
+        "expanded_rate": 10.4263,
+        "participation_rate": 12.2619,
+        "absorption_rate": 11.7121,
+        "working_age_pop": 1221441.5537
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 3.8098,
+        "expanded_rate": 8.2949,
+        "participation_rate": 9.327,
+        "absorption_rate": 8.9717,
+        "working_age_pop": 1231772.7698
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 2.1918,
+        "expanded_rate": 7.3952,
+        "participation_rate": 9.11,
+        "absorption_rate": 8.9104,
+        "working_age_pop": 1242148.3547
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 2.0355,
+        "expanded_rate": 6.9369,
+        "participation_rate": 9.3213,
+        "absorption_rate": 9.1316,
+        "working_age_pop": 1252626.0191
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 4.17,
+        "expanded_rate": 12.1945,
+        "participation_rate": 10.6366,
+        "absorption_rate": 10.1931,
+        "working_age_pop": 1262991.4696
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 2.2109,
+        "expanded_rate": 12.3886,
+        "participation_rate": 10.6735,
+        "absorption_rate": 10.4375,
+        "working_age_pop": 1273078.3312
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 4.5408,
+        "expanded_rate": 12.176,
+        "participation_rate": 10.7448,
+        "absorption_rate": 10.2569,
+        "working_age_pop": 1283223.4592
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 3.3567,
+        "expanded_rate": 13.0414,
+        "participation_rate": 8.749,
+        "absorption_rate": 8.4553,
+        "working_age_pop": 1293426.2721
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 7.5503,
+        "expanded_rate": 14.7705,
+        "participation_rate": 10.0354,
+        "absorption_rate": 9.2777,
+        "working_age_pop": 1303389.7723
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 5.7435,
+        "expanded_rate": 15.9345,
+        "participation_rate": 9.9093,
+        "absorption_rate": 9.3402,
+        "working_age_pop": 1312893.4538
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 1.7366,
+        "expanded_rate": 8.51,
+        "participation_rate": 9.5752,
+        "absorption_rate": 9.4089,
+        "working_age_pop": 1322446.9229
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 3.4916,
+        "expanded_rate": 11.3728,
+        "participation_rate": 10.9616,
+        "absorption_rate": 10.5789,
+        "working_age_pop": 1332049.5437
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 2.5173,
+        "expanded_rate": 9.6134,
+        "participation_rate": 11.5099,
+        "absorption_rate": 11.2201,
+        "working_age_pop": 1342059.8098
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 3.3358,
+        "expanded_rate": 11.0289,
+        "participation_rate": 11.9055,
+        "absorption_rate": 11.5083,
+        "working_age_pop": 1352261.0865
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 2.6263,
+        "expanded_rate": 9.7309,
+        "participation_rate": 11.4331,
+        "absorption_rate": 11.1329,
+        "working_age_pop": 1362512.174
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 3.2851,
+        "expanded_rate": 8.1529,
+        "participation_rate": 11.0312,
+        "absorption_rate": 10.6688,
+        "working_age_pop": 1372812.3849
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 4.328,
+        "expanded_rate": 11.8643,
+        "participation_rate": 10.7345,
+        "absorption_rate": 10.2699,
+        "working_age_pop": 1383876.7526
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 5.8384,
+        "expanded_rate": 15.0929,
+        "participation_rate": 11.1789,
+        "absorption_rate": 10.5262,
+        "working_age_pop": 1395469.3163
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 3.5506,
+        "expanded_rate": 7.811,
+        "participation_rate": 10.6316,
+        "absorption_rate": 10.2541,
+        "working_age_pop": 1407181.7736
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 7.9412,
+        "expanded_rate": 17.8844,
+        "participation_rate": 10.1981,
+        "absorption_rate": 9.3882,
+        "working_age_pop": 1418951.3575
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 3.1747,
+        "expanded_rate": 6.5157,
+        "participation_rate": 10.1403,
+        "absorption_rate": 9.8183,
+        "working_age_pop": 1431739.3934
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 6.7018,
+        "expanded_rate": 11.5266,
+        "participation_rate": 9.8821,
+        "absorption_rate": 9.2198,
+        "working_age_pop": 1445358.2361
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 5.9226,
+        "expanded_rate": 12.5212,
+        "participation_rate": 9.8882,
+        "absorption_rate": 9.3025,
+        "working_age_pop": 1459048.7181
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 4.1322,
+        "expanded_rate": 9.4831,
+        "participation_rate": 9.6733,
+        "absorption_rate": 9.2736,
+        "working_age_pop": 1472808.3809
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 5.1521,
+        "expanded_rate": 13.1508,
+        "participation_rate": 10.006,
+        "absorption_rate": 9.4905,
+        "working_age_pop": 1487629.2085
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 4.5239,
+        "expanded_rate": 7.0639,
+        "participation_rate": 8.4522,
+        "absorption_rate": 8.0698,
+        "working_age_pop": 1503210.8566
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 5.7703,
+        "expanded_rate": 14.6876,
+        "participation_rate": 7.3534,
+        "absorption_rate": 6.9291,
+        "working_age_pop": 1518887.0123
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 4.6573,
+        "expanded_rate": 11.4131,
+        "participation_rate": 9.4212,
+        "absorption_rate": 8.9824,
+        "working_age_pop": 1534656.9645
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 3.8,
+        "expanded_rate": 10.7836,
+        "participation_rate": 8.1031,
+        "absorption_rate": 7.7952,
+        "working_age_pop": 1551175.4932
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 4.9014,
+        "expanded_rate": 12.1021,
+        "participation_rate": 8.6012,
+        "absorption_rate": 8.1796,
+        "working_age_pop": 1568095.6843
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 6.1654,
+        "expanded_rate": 10.4879,
+        "participation_rate": 10.1309,
+        "absorption_rate": 9.5063,
+        "working_age_pop": 1585125.5466
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 4.2688,
+        "expanded_rate": 9.4023,
+        "participation_rate": 9.5512,
+        "absorption_rate": 9.1435,
+        "working_age_pop": 1602264.2548
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 2.646,
+        "expanded_rate": 9.1996,
+        "participation_rate": 9.9881,
+        "absorption_rate": 9.7238,
+        "working_age_pop": 1619571.2964
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 3.7737,
+        "expanded_rate": 8.7745,
+        "participation_rate": 10.8118,
+        "absorption_rate": 10.4038,
+        "working_age_pop": 1636670.5365
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 2.4434,
+        "expanded_rate": 11.3355,
+        "participation_rate": 10.6787,
+        "absorption_rate": 10.4178,
+        "working_age_pop": 1653971.3987
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 4.5072,
+        "expanded_rate": 8.5591,
+        "participation_rate": 10.0554,
+        "absorption_rate": 9.6022,
+        "working_age_pop": 1671380.1493
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 4.5644,
+        "expanded_rate": 14.3417,
+        "participation_rate": 10.5494,
+        "absorption_rate": 10.0679,
+        "working_age_pop": 1688424.6858
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 1.6605,
+        "expanded_rate": 8.1715,
+        "participation_rate": 10.9918,
+        "absorption_rate": 10.8093,
+        "working_age_pop": 1704821.8544
+      }
+    ],
+    "70-74": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 1.0973,
+        "expanded_rate": 10.7171,
+        "participation_rate": 5.1257,
+        "absorption_rate": 5.0694,
+        "working_age_pop": 818231.5809
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 5.485,
+        "expanded_rate": 11.5663,
+        "participation_rate": 4.5356,
+        "absorption_rate": 4.2868,
+        "working_age_pop": 824882.5239
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 5.553,
+        "expanded_rate": 14.1706,
+        "participation_rate": 5.4134,
+        "absorption_rate": 5.1128,
+        "working_age_pop": 832091.5208
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 1.6327,
+        "expanded_rate": 9.5647,
+        "participation_rate": 4.9893,
+        "absorption_rate": 4.9078,
+        "working_age_pop": 839718.6207
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 4.0653,
+        "expanded_rate": 12.8675,
+        "participation_rate": 5.1184,
+        "absorption_rate": 4.9103,
+        "working_age_pop": 847363.8712
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 2.437,
+        "expanded_rate": 4.2559,
+        "participation_rate": 5.5885,
+        "absorption_rate": 5.4523,
+        "working_age_pop": 855069.5933
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 4.3845,
+        "expanded_rate": 20.8624,
+        "participation_rate": 5.1043,
+        "absorption_rate": 4.8805,
+        "working_age_pop": 863482.7441
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 2.3715,
+        "expanded_rate": 13.1436,
+        "participation_rate": 5.0746,
+        "absorption_rate": 4.9542,
+        "working_age_pop": 872475.5322
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 0.0,
+        "expanded_rate": 8.4288,
+        "participation_rate": 6.5393,
+        "absorption_rate": 6.5393,
+        "working_age_pop": 881514.5589
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 1.7031,
+        "expanded_rate": 11.0855,
+        "participation_rate": 5.6934,
+        "absorption_rate": 5.5964,
+        "working_age_pop": 890599.287
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 4.0563,
+        "expanded_rate": 9.3626,
+        "participation_rate": 5.8539,
+        "absorption_rate": 5.6165,
+        "working_age_pop": 899882.8659
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 0.0,
+        "expanded_rate": 6.2744,
+        "participation_rate": 5.8168,
+        "absorption_rate": 5.8168,
+        "working_age_pop": 909168.1755
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 5.0688,
+        "expanded_rate": 13.1446,
+        "participation_rate": 5.7011,
+        "absorption_rate": 5.4121,
+        "working_age_pop": 918504.4024
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 0.0,
+        "expanded_rate": 9.295,
+        "participation_rate": 5.3592,
+        "absorption_rate": 5.3592,
+        "working_age_pop": 927891.052
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 3.1916,
+        "expanded_rate": 9.8678,
+        "participation_rate": 5.0965,
+        "absorption_rate": 4.9338,
+        "working_age_pop": 937479.8404
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 1.5328,
+        "expanded_rate": 11.3509,
+        "participation_rate": 4.6147,
+        "absorption_rate": 4.544,
+        "working_age_pop": 947068.1845
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 3.6077,
+        "expanded_rate": 7.7791,
+        "participation_rate": 5.4739,
+        "absorption_rate": 5.2764,
+        "working_age_pop": 956713.7804
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 3.6031,
+        "expanded_rate": 8.3854,
+        "participation_rate": 6.1281,
+        "absorption_rate": 5.9073,
+        "working_age_pop": 966416.1908
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 2.491,
+        "expanded_rate": 8.8284,
+        "participation_rate": 5.2967,
+        "absorption_rate": 5.1648,
+        "working_age_pop": 976112.4923
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 2.8379,
+        "expanded_rate": 11.9913,
+        "participation_rate": 4.9636,
+        "absorption_rate": 4.8228,
+        "working_age_pop": 985594.33
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 5.6802,
+        "expanded_rate": 7.5449,
+        "participation_rate": 5.0368,
+        "absorption_rate": 4.7507,
+        "working_age_pop": 995187.3417
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 8.0229,
+        "expanded_rate": 19.1103,
+        "participation_rate": 3.9663,
+        "absorption_rate": 3.6481,
+        "working_age_pop": 1004840.5576
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 1.7405,
+        "expanded_rate": 13.1183,
+        "participation_rate": 3.3345,
+        "absorption_rate": 3.2764,
+        "working_age_pop": 1014280.8137
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 1.4624,
+        "expanded_rate": 9.7697,
+        "participation_rate": 3.1383,
+        "absorption_rate": 3.0924,
+        "working_age_pop": 1023358.3991
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 1.4488,
+        "expanded_rate": 11.8887,
+        "participation_rate": 3.2456,
+        "absorption_rate": 3.1986,
+        "working_age_pop": 1032491.545
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 6.3115,
+        "expanded_rate": 14.8643,
+        "participation_rate": 4.6153,
+        "absorption_rate": 4.324,
+        "working_age_pop": 1041683.8821
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 3.4459,
+        "expanded_rate": 10.4317,
+        "participation_rate": 3.8981,
+        "absorption_rate": 3.7637,
+        "working_age_pop": 1050694.9384
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 0.0,
+        "expanded_rate": 2.238,
+        "participation_rate": 3.6758,
+        "absorption_rate": 3.6758,
+        "working_age_pop": 1059336.6591
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 5.1344,
+        "expanded_rate": 6.1296,
+        "participation_rate": 3.4871,
+        "absorption_rate": 3.3081,
+        "working_age_pop": 1068029.5312
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 3.5694,
+        "expanded_rate": 4.9027,
+        "participation_rate": 4.8778,
+        "absorption_rate": 4.7037,
+        "working_age_pop": 1076776.0939
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 7.4526,
+        "expanded_rate": 13.6291,
+        "participation_rate": 3.5743,
+        "absorption_rate": 3.3079,
+        "working_age_pop": 1085550.4798
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 3.8317,
+        "expanded_rate": 6.7788,
+        "participation_rate": 3.248,
+        "absorption_rate": 3.1236,
+        "working_age_pop": 1094162.3144
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 1.1276,
+        "expanded_rate": 4.2719,
+        "participation_rate": 3.7339,
+        "absorption_rate": 3.6918,
+        "working_age_pop": 1102826.4176
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 4.152,
+        "expanded_rate": 7.7469,
+        "participation_rate": 4.3085,
+        "absorption_rate": 4.1297,
+        "working_age_pop": 1111542.2451
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 1.1399,
+        "expanded_rate": 5.2501,
+        "participation_rate": 4.5884,
+        "absorption_rate": 4.5361,
+        "working_age_pop": 1120636.5599
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 0.8868,
+        "expanded_rate": 5.0183,
+        "participation_rate": 4.3438,
+        "absorption_rate": 4.3053,
+        "working_age_pop": 1129913.2875
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 3.0129,
+        "expanded_rate": 11.5237,
+        "participation_rate": 5.3427,
+        "absorption_rate": 5.1818,
+        "working_age_pop": 1139294.9331
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 6.5114,
+        "expanded_rate": 6.5114,
+        "participation_rate": 5.8976,
+        "absorption_rate": 5.5136,
+        "working_age_pop": 1148730.5115
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 0.0,
+        "expanded_rate": 8.1689,
+        "participation_rate": 6.2683,
+        "absorption_rate": 6.2683,
+        "working_age_pop": 1158837.8171
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 1.3565,
+        "expanded_rate": 4.0184,
+        "participation_rate": 6.4528,
+        "absorption_rate": 6.3653,
+        "working_age_pop": 1169454.8059
+      }
+    ],
+    "75+": [
+      {
+        "period": "2015Q1",
+        "Year": 2015,
+        "Qtr": 1,
+        "official_rate": 7.2686,
+        "expanded_rate": 13.2485,
+        "participation_rate": 2.167,
+        "absorption_rate": 2.0095,
+        "working_age_pop": 887828.9524
+      },
+      {
+        "period": "2015Q2",
+        "Year": 2015,
+        "Qtr": 2,
+        "official_rate": 4.6107,
+        "expanded_rate": 4.6107,
+        "participation_rate": 2.7306,
+        "absorption_rate": 2.6047,
+        "working_age_pop": 896926.6666
+      },
+      {
+        "period": "2015Q3",
+        "Year": 2015,
+        "Qtr": 3,
+        "official_rate": 5.2438,
+        "expanded_rate": 11.452,
+        "participation_rate": 2.4938,
+        "absorption_rate": 2.363,
+        "working_age_pop": 906158.5949
+      },
+      {
+        "period": "2015Q4",
+        "Year": 2015,
+        "Qtr": 4,
+        "official_rate": 10.1727,
+        "expanded_rate": 12.4363,
+        "participation_rate": 2.3968,
+        "absorption_rate": 2.153,
+        "working_age_pop": 915337.8599
+      },
+      {
+        "period": "2016Q1",
+        "Year": 2016,
+        "Qtr": 1,
+        "official_rate": 4.0955,
+        "expanded_rate": 18.9578,
+        "participation_rate": 2.5274,
+        "absorption_rate": 2.4239,
+        "working_age_pop": 924550.4686
+      },
+      {
+        "period": "2016Q2",
+        "Year": 2016,
+        "Qtr": 2,
+        "official_rate": 1.1378,
+        "expanded_rate": 2.1062,
+        "participation_rate": 2.5568,
+        "absorption_rate": 2.5278,
+        "working_age_pop": 933847.5287
+      },
+      {
+        "period": "2016Q3",
+        "Year": 2016,
+        "Qtr": 3,
+        "official_rate": 8.4755,
+        "expanded_rate": 20.0851,
+        "participation_rate": 2.8832,
+        "absorption_rate": 2.6388,
+        "working_age_pop": 943582.1129
+      },
+      {
+        "period": "2016Q4",
+        "Year": 2016,
+        "Qtr": 4,
+        "official_rate": 0.0,
+        "expanded_rate": 11.5478,
+        "participation_rate": 2.1663,
+        "absorption_rate": 2.1663,
+        "working_age_pop": 953602.4501
+      },
+      {
+        "period": "2017Q1",
+        "Year": 2017,
+        "Qtr": 1,
+        "official_rate": 2.0657,
+        "expanded_rate": 17.9752,
+        "participation_rate": 1.8691,
+        "absorption_rate": 1.8305,
+        "working_age_pop": 963680.0116
+      },
+      {
+        "period": "2017Q2",
+        "Year": 2017,
+        "Qtr": 2,
+        "official_rate": 1.837,
+        "expanded_rate": 22.9359,
+        "participation_rate": 1.9456,
+        "absorption_rate": 1.9098,
+        "working_age_pop": 973814.2567
+      },
+      {
+        "period": "2017Q3",
+        "Year": 2017,
+        "Qtr": 3,
+        "official_rate": 5.2606,
+        "expanded_rate": 13.359,
+        "participation_rate": 2.6135,
+        "absorption_rate": 2.476,
+        "working_age_pop": 983866.4486
+      },
+      {
+        "period": "2017Q4",
+        "Year": 2017,
+        "Qtr": 4,
+        "official_rate": 5.4641,
+        "expanded_rate": 10.7753,
+        "participation_rate": 3.4555,
+        "absorption_rate": 3.2667,
+        "working_age_pop": 993613.367
+      },
+      {
+        "period": "2018Q1",
+        "Year": 2018,
+        "Qtr": 1,
+        "official_rate": 6.3888,
+        "expanded_rate": 17.7167,
+        "participation_rate": 3.0183,
+        "absorption_rate": 2.8255,
+        "working_age_pop": 1003408.6307
+      },
+      {
+        "period": "2018Q2",
+        "Year": 2018,
+        "Qtr": 2,
+        "official_rate": 4.8119,
+        "expanded_rate": 13.1323,
+        "participation_rate": 2.6587,
+        "absorption_rate": 2.5308,
+        "working_age_pop": 1013251.669
+      },
+      {
+        "period": "2018Q3",
+        "Year": 2018,
+        "Qtr": 3,
+        "official_rate": 0.9359,
+        "expanded_rate": 9.2353,
+        "participation_rate": 2.7495,
+        "absorption_rate": 2.7237,
+        "working_age_pop": 1023436.0655
+      },
+      {
+        "period": "2018Q4",
+        "Year": 2018,
+        "Qtr": 4,
+        "official_rate": 1.087,
+        "expanded_rate": 16.6645,
+        "participation_rate": 2.1577,
+        "absorption_rate": 2.1342,
+        "working_age_pop": 1033743.5861
+      },
+      {
+        "period": "2019Q1",
+        "Year": 2019,
+        "Qtr": 1,
+        "official_rate": 1.3133,
+        "expanded_rate": 12.6558,
+        "participation_rate": 1.8864,
+        "absorption_rate": 1.8617,
+        "working_age_pop": 1044102.333
+      },
+      {
+        "period": "2019Q2",
+        "Year": 2019,
+        "Qtr": 2,
+        "official_rate": 6.3516,
+        "expanded_rate": 17.315,
+        "participation_rate": 1.9396,
+        "absorption_rate": 1.8164,
+        "working_age_pop": 1054511.6919
+      },
+      {
+        "period": "2019Q3",
+        "Year": 2019,
+        "Qtr": 3,
+        "official_rate": 7.3186,
+        "expanded_rate": 20.7258,
+        "participation_rate": 2.6608,
+        "absorption_rate": 2.4661,
+        "working_age_pop": 1065340.2098
+      },
+      {
+        "period": "2019Q4",
+        "Year": 2019,
+        "Qtr": 4,
+        "official_rate": 3.3181,
+        "expanded_rate": 15.1027,
+        "participation_rate": 2.5084,
+        "absorption_rate": 2.4251,
+        "working_age_pop": 1076356.7824
+      },
+      {
+        "period": "2020Q1",
+        "Year": 2020,
+        "Qtr": 1,
+        "official_rate": 9.5464,
+        "expanded_rate": 14.7155,
+        "participation_rate": 2.2031,
+        "absorption_rate": 1.9928,
+        "working_age_pop": 1087490.2019
+      },
+      {
+        "period": "2020Q2",
+        "Year": 2020,
+        "Qtr": 2,
+        "official_rate": 2.224,
+        "expanded_rate": 2.224,
+        "participation_rate": 1.7344,
+        "absorption_rate": 1.6959,
+        "working_age_pop": 1098677.0849
+      },
+      {
+        "period": "2020Q3",
+        "Year": 2020,
+        "Qtr": 3,
+        "official_rate": 2.8723,
+        "expanded_rate": 2.8723,
+        "participation_rate": 1.4677,
+        "absorption_rate": 1.4255,
+        "working_age_pop": 1110344.5231
+      },
+      {
+        "period": "2020Q4",
+        "Year": 2020,
+        "Qtr": 4,
+        "official_rate": 10.6513,
+        "expanded_rate": 10.6513,
+        "participation_rate": 1.2232,
+        "absorption_rate": 1.0929,
+        "working_age_pop": 1122289.0536
+      },
+      {
+        "period": "2021Q1",
+        "Year": 2021,
+        "Qtr": 1,
+        "official_rate": 10.9132,
+        "expanded_rate": 15.3705,
+        "participation_rate": 1.1469,
+        "absorption_rate": 1.0217,
+        "working_age_pop": 1134300.4203
+      },
+      {
+        "period": "2021Q2",
+        "Year": 2021,
+        "Qtr": 2,
+        "official_rate": 7.6642,
+        "expanded_rate": 7.6642,
+        "participation_rate": 1.5682,
+        "absorption_rate": 1.448,
+        "working_age_pop": 1146375.5415
+      },
+      {
+        "period": "2021Q3",
+        "Year": 2021,
+        "Qtr": 3,
+        "official_rate": 8.223,
+        "expanded_rate": 18.9049,
+        "participation_rate": 1.5264,
+        "absorption_rate": 1.4008,
+        "working_age_pop": 1158990.4899
+      },
+      {
+        "period": "2021Q4",
+        "Year": 2021,
+        "Qtr": 4,
+        "official_rate": 0.0,
+        "expanded_rate": 0.8622,
+        "participation_rate": 3.0238,
+        "absorption_rate": 3.0238,
+        "working_age_pop": 1171866.7857
+      },
+      {
+        "period": "2022Q1",
+        "Year": 2022,
+        "Qtr": 1,
+        "official_rate": 6.2433,
+        "expanded_rate": 14.8005,
+        "participation_rate": 2.6386,
+        "absorption_rate": 2.4738,
+        "working_age_pop": 1184821.5023
+      },
+      {
+        "period": "2022Q2",
+        "Year": 2022,
+        "Qtr": 2,
+        "official_rate": 0.0,
+        "expanded_rate": 8.412,
+        "participation_rate": 2.8373,
+        "absorption_rate": 2.8373,
+        "working_age_pop": 1197850.8079
+      },
+      {
+        "period": "2022Q3",
+        "Year": 2022,
+        "Qtr": 3,
+        "official_rate": 2.0132,
+        "expanded_rate": 2.3501,
+        "participation_rate": 2.3921,
+        "absorption_rate": 2.3439,
+        "working_age_pop": 1211366.8945
+      },
+      {
+        "period": "2022Q4",
+        "Year": 2022,
+        "Qtr": 4,
+        "official_rate": 8.2878,
+        "expanded_rate": 12.4229,
+        "participation_rate": 2.444,
+        "absorption_rate": 2.2414,
+        "working_age_pop": 1225085.4882
+      },
+      {
+        "period": "2023Q1",
+        "Year": 2023,
+        "Qtr": 1,
+        "official_rate": 0.7482,
+        "expanded_rate": 5.9562,
+        "participation_rate": 2.2513,
+        "absorption_rate": 2.2345,
+        "working_age_pop": 1238890.8439
+      },
+      {
+        "period": "2023Q2",
+        "Year": 2023,
+        "Qtr": 2,
+        "official_rate": 9.2019,
+        "expanded_rate": 15.1247,
+        "participation_rate": 2.5947,
+        "absorption_rate": 2.3559,
+        "working_age_pop": 1252782.2786
+      },
+      {
+        "period": "2023Q3",
+        "Year": 2023,
+        "Qtr": 3,
+        "official_rate": 1.5119,
+        "expanded_rate": 3.1665,
+        "participation_rate": 2.4937,
+        "absorption_rate": 2.456,
+        "working_age_pop": 1267044.0964
+      },
+      {
+        "period": "2023Q4",
+        "Year": 2023,
+        "Qtr": 4,
+        "official_rate": 0.0,
+        "expanded_rate": 5.0503,
+        "participation_rate": 3.4326,
+        "absorption_rate": 3.4326,
+        "working_age_pop": 1281374.0894
+      },
+      {
+        "period": "2024Q1",
+        "Year": 2024,
+        "Qtr": 1,
+        "official_rate": 5.2817,
+        "expanded_rate": 7.6238,
+        "participation_rate": 2.1935,
+        "absorption_rate": 2.0776,
+        "working_age_pop": 1295879.1147
+      },
+      {
+        "period": "2024Q2",
+        "Year": 2024,
+        "Qtr": 2,
+        "official_rate": 6.3798,
+        "expanded_rate": 10.1667,
+        "participation_rate": 2.5241,
+        "absorption_rate": 2.3631,
+        "working_age_pop": 1310480.7251
+      },
+      {
+        "period": "2024Q3",
+        "Year": 2024,
+        "Qtr": 3,
+        "official_rate": 3.9582,
+        "expanded_rate": 6.5189,
+        "participation_rate": 3.1237,
+        "absorption_rate": 3.0001,
+        "working_age_pop": 1325321.3875
+      },
+      {
+        "period": "2024Q4",
+        "Year": 2024,
+        "Qtr": 4,
+        "official_rate": 0.0,
+        "expanded_rate": 1.3413,
+        "participation_rate": 2.634,
+        "absorption_rate": 2.634,
+        "working_age_pop": 1340165.7667
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "title": "South Africa Quarterly Labour Market Dynamics (2015–2024)",
+    "source": "Statistics South Africa (Stats SA) Labour Market Dynamics in South Africa (LMDSA) / QLFS microdata",
+    "coverage": "2015Q1–2024Q4 (40 continuous quarters)",
+    "methodology": {
+      "official_rate": "Unemployed (strict) / (Employed + Unemployed strict) * 100",
+      "expanded_rate": "Unemployed (expanded, incl. discouraged) / (Employed + Unemployed expanded) * 100",
+      "participation_rate": "Labour Force / Working-Age Population * 100",
+      "absorption_rate": "Employed / Working-Age Population * 100",
+      "standard_errors": "Taylor-linearised ratio estimator with PSUs nested in strata (with-replacement approximation).",
+      "caveats": [
+        "2015–2021 annual LMDSA weights are scaled by 4x to match quarterly population totals.",
+        "2016 source microdata lacks Geo_type values; 2020 lacks Farms observations.",
+        "COVID-19 lockdown in 2020Q2 depressed strict job search, temporarily lowering the official rate while the expanded rate and inactivity surged."
+      ]
+    }
+  },
+  "kpis": {
+    "official_rate_latest": 31.5177,
+    "official_rate_start": 26.1505,
+    "official_rate_change_pp": 5.3672,
+    "expanded_rate_latest": 41.4753,
+    "peak_official_rate": {
+      "period": "2021Q4",
+      "value": 34.9723
+    },
+    "trough_official_rate": {
+      "period": "2020Q2",
+      "value": 23.1138
+    },
+    "working_age_pop_latest_m": 45.775,
+    "employed_latest_m": 17.3719,
+    "youth_15_24_official_latest": 59.6369,
+    "youth_15_24_neet_share_latest": 33.5417
+  },
+  "sections": [
+    {
+      "id": "national_trajectory",
+      "title": "1. Structural Rise in Unemployment (2015–2024)",
+      "chart_file": "01_national_trends.json",
+      "summary": "Over the decade from 2015Q1 to 2024Q4, South Africa's official unemployment rate climbed by +5.37 percentage points (from 26.15% to 31.52%), while the expanded rate rose from 35.89% to 41.48%.",
+      "key_findings": [
+        "Working-age population expanded from 38.70M to 45.77M (+7.07M), outpacing net job creation (+1.72M).",
+        "The absorption rate declined from 40.43% to 37.95%, indicating fewer working-age adults hold employment.",
+        "During the 2020Q2 COVID-19 lockdown, employment fell sharply from 16.60M to 14.34M; strict unemployment dipped temporarily as job search halted, before peaking at 34.97% in 2021Q4."
+      ]
+    },
+    {
+      "id": "provincial_inequality",
+      "title": "2. Persistent Provincial Disparities",
+      "chart_file": "02_provincial_comparison.json",
+      "summary": "Regional inequality remains stark in 2024Q4: North West (41.13%) has more than double the official unemployment rate of Western Cape (19.27%).",
+      "key_findings": [
+        "Highest official unemployment (2024Q4): North West (41.13%), Free State (37.30%), and Eastern Cape (36.29%).",
+        "Lowest official unemployment (2024Q4): Western Cape (19.27%) and Northern Cape (26.96%).",
+        "Western Cape and Gauteng consistently maintain the highest labour force participation and absorption rates."
+      ]
+    },
+    {
+      "id": "youth_neet_crisis",
+      "title": "3. Youth Unemployment & NEET Exclusion",
+      "chart_file": "03_youth_neet_trends.json",
+      "summary": "Young South Africans bear the brunt of labour market exclusion. In 2024Q4, official unemployment reached 59.64% for ages 15–24 and 44.63% for ages 15–34.",
+      "key_findings": [
+        "15–24 official unemployment rose from 50.30% (2015Q1) to 59.64% (2024Q4).",
+        "In 2024Q4, 33.54% of 15–24 year-olds (3.45M) and 42.85% of 15–34 year-olds (8.96M) were NEET.",
+        "Low youth absorption reflects severe school-to-work transition barriers and limited entry-level hiring."
+      ]
+    },
+    {
+      "id": "education_premium",
+      "title": "4. The Education Premium in Employment",
+      "chart_file": "04_education_trends.json",
+      "summary": "Higher educational attainment strongly insulates workers from unemployment. In 2024Q4, tertiary graduates recorded an official unemployment rate of 14.59%, compared to 39.38% for incomplete secondary and 33.59% for matric holders.",
+      "key_findings": [
+        "Tertiary absorption rate (68.40%) is more than double that of incomplete secondary (28.52%).",
+        "Even among matriculants (Secondary completed), unemployment remains elevated, highlighting skills mismatch and weak demand for mid-skill labour."
+      ]
+    },
+    {
+      "id": "spatial_divide",
+      "title": "5. Spatial & Geography-Type Divide",
+      "chart_file": "05_geotype_trends.json",
+      "summary": "Spatial apartheid legacies remain visible across settlement types in 2024Q4: Traditional areas face 41.52% official unemployment (56.64% expanded), versus 29.39% in Urban areas and 14.97% on Farms.",
+      "key_findings": [
+        "The gap between official and expanded unemployment is widest in Traditional areas (15.13 pp), signalling high discouragement and transport/search costs.",
+        "Urban areas account for the largest share of employment, while Farms exhibit the highest absorption rate (52.51%)."
+      ]
+    }
+  ]
+}

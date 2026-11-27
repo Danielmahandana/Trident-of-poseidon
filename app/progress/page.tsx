@@ -1,18 +1,16 @@
 import React from "react";
-import { ProgressLog } from "@/components/ProgressLog";
-import { SteppedHorizon } from "@/components/SteppedHorizon";
+import { NotPublished } from "@/components/NotPublished";
 
 export const metadata = {
-  title: "Lab Progress — Trident of Poseidon",
-  description:
-    "Continuous research changelog, evaluation runs, dataset updates, and field notes.",
+  title: "Research Updates — Labour Market Intelligence Lab",
+  description: "No additional research updates have been published yet.",
 };
 
 export default function ProgressPage() {
   return (
-    <div className="bg-[#FAF8F4] pt-20">
-      <ProgressLog />
-      <SteppedHorizon variant="basin" />
-    </div>
+    <NotPublished
+      section="Research updates"
+      title="No additional research updates have been published yet."
+    />
   );
 }

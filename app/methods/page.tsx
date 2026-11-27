@@ -1,4 +1,6 @@
 import React from "react";
+import Link from "next/link";
+import analysis from "@/web_data/research_analysis.json";
 import {
   HalftoneLandscapeIllustration,
   SteppedStrataIllustration,
@@ -7,77 +9,105 @@ import {
 export const metadata = {
   title: "07 Methods — Labour Market Intelligence Lab",
   description:
-    "Research methodology, statistical methods, evaluation protocols, reproducibility, and limitations.",
+    "Statistical methods, rate definitions, Taylor-linearised standard errors, and microdata caveats.",
 };
 
-const SECTIONS = [
-  {
-    num: "M.01",
-    title: "Modelling Methodology",
-    body: "We represent occupations as continuous distributions over 18,400 task primitives rather than static title strings. Skill transitions are modelled as directed weighted graphs conditioned on NQF/EQF certification overlap.",
-  },
-  {
-    num: "M.02",
-    title: "Evaluation Protocols",
-    body: "All forecasting checkpoints are evaluated on strictly proper scoring rules (mean log score and expected calibration error) against held-out regional labour releases occurring strictly after each model's knowledge cutoff.",
-  },
-  {
-    num: "M.03",
-    title: "Reproducibility & Data Versioning",
-    body: "Every published figure and benchmark table on this platform is rendered directly from versioned JSON artifacts in the lab repository, linking each visual directly to its underlying evaluation run ID.",
-  },
-  {
-    num: "M.04",
-    title: "Limitations & Assumptions",
-    body: "Online vacancy corpora under-represent informal-sector apprenticeships and micro-enterprises. We explicitly document spatial smoothing errors and language biases alongside every model release.",
-  },
-];
-
 export default function MethodsPage() {
+  const m = analysis.metadata.methodology;
+  const definitions = [
+    { label: "Official Unemployment Rate", formula: m.official_rate },
+    { label: "Expanded Unemployment Rate", formula: m.expanded_rate },
+    { label: "Labour Force Participation Rate", formula: m.participation_rate },
+    { label: "Absorption Rate", formula: m.absorption_rate },
+  ];
+
   return (
-    <div className="bg-[#F5F2EA] text-[#171717] pt-28 pb-24">
+    <div className="bg-[#F5F2EA] text-[#171717] pt-28 pb-28">
       <div className="max-w-6xl mx-auto px-6 sm:px-10">
-        <p className="font-mono text-xs tracking-[0.18em] uppercase text-[#5E7361] mb-3">
-          07 / METHODS
-        </p>
-        <h1 className="font-serif text-4xl sm:text-6xl tracking-tight max-w-3xl mb-6">
-          Methodology, evaluation protocols &amp; reproducibility.
-        </h1>
-        <p className="text-base text-[#6E6D66] max-w-2xl leading-relaxed mb-12">
-          Transparency about how signals become evidence—including our
-          statistical foundations, scoring rules, and known limitations.
-        </p>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          {/* Sticky Left TOC */}
+          <aside className="hidden lg:block lg:col-span-3 sticky top-28">
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6E6D66] mb-5">
+              METHODS · CONTENTS
+            </p>
+            <nav className="space-y-3 text-sm text-[#6E6D66]">
+              <a href="#definitions" className="block hover:text-[#171717]">
+                Rate Definitions
+              </a>
+              <a href="#estimator" className="block hover:text-[#171717]">
+                Standard Errors &amp; Estimator
+              </a>
+              <a href="#limitations" className="block hover:text-[#171717]">
+                Limitations &amp; Caveats
+              </a>
+            </nav>
+          </aside>
 
-        <div className="py-6 border-y border-[#171717]/12 mb-14">
-          <HalftoneLandscapeIllustration className="w-full h-48" />
-          <p className="font-mono text-[11px] text-[#6E6D66] mt-3">
-            Fig. M1 — Live halftone elevation field: ink points encode baseline
-            occupational density; sage ridge tracks emerging task-shift
-            gradients.
-          </p>
-        </div>
-
-        <div className="divide-y divide-[#171717]/12 border-y border-[#171717]/12">
-          {SECTIONS.map((s) => (
-            <div
-              key={s.num}
-              className="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline"
-            >
-              <span className="md:col-span-2 font-mono text-xs text-[#5E7361]">
-                {s.num}
-              </span>
-              <h2 className="md:col-span-4 font-serif text-2xl text-[#171717]">
-                {s.title}
-              </h2>
-              <p className="md:col-span-6 text-sm text-[#6E6D66] leading-relaxed">
-                {s.body}
+          {/* Main Editorial Column */}
+          <article className="lg:col-span-9 max-w-[740px]">
+            <header className="mb-12">
+              <p className="font-mono text-xs tracking-[0.18em] uppercase text-[#5E7361] mb-4">
+                07 / METHODS &amp; REPRODUCIBILITY
               </p>
-            </div>
-          ))}
-        </div>
+              <h1 className="font-serif text-4xl sm:text-5xl tracking-tight leading-[1.08] text-[#171717] mb-5">
+                Statistical methodology, estimators &amp; caveats.
+              </h1>
+              <p className="text-base text-[#6E6D66] leading-relaxed">
+                Exact definitions and variance estimation protocols used across
+                our {analysis.metadata.coverage} microdata pipeline.
+              </p>
+            </header>
 
-        <div className="mt-16">
-          <SteppedStrataIllustration className="w-full h-20" />
+            <div className="py-5 border-y border-[#171717]/12 mb-14">
+              <HalftoneLandscapeIllustration className="w-full h-44" />
+            </div>
+
+            <section id="definitions" className="scroll-mt-28 mb-16">
+              <h2 className="font-serif text-2xl sm:text-3xl text-[#171717] mb-6">
+                Labour Market Indicator Definitions
+              </h2>
+              <div className="divide-y divide-[#171717]/12 border-y border-[#171717]/12">
+                {definitions.map((d) => (
+                  <div key={d.label} className="py-5">
+                    <h3 className="font-medium text-sm text-[#171717] mb-1.5">
+                      {d.label}
+                    </h3>
+                    <code className="font-mono text-xs text-[#5E7361] block">
+                      {d.formula}
+                    </code>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <section id="estimator" className="scroll-mt-28 mb-16">
+              <h2 className="font-serif text-2xl sm:text-3xl text-[#171717] mb-4">
+                Variance &amp; Confidence Interval Estimation
+              </h2>
+              <p className="text-[16px] leading-[1.75] text-[#262624]">
+                {m.standard_errors}
+              </p>
+            </section>
+
+            <section id="limitations" className="scroll-mt-28 mb-14">
+              <h2 className="font-serif text-2xl sm:text-3xl text-[#171717] mb-4">
+                Limitations &amp; Microdata Caveats
+              </h2>
+              <ul className="space-y-3 text-sm sm:text-base text-[#4B4A45] list-disc pl-5 leading-relaxed">
+                {m.caveats.map((c, i) => (
+                  <li key={i}>{c}</li>
+                ))}
+              </ul>
+            </section>
+
+            <div className="mt-10 mb-12 font-mono text-xs uppercase tracking-wider">
+              <Link href="/research" className="text-[#5E7361] hover:underline">
+                Return to Research Studies →
+              </Link>
+            </div>
+
+            <SteppedStrataIllustration className="w-full h-20" />
+          </article>
         </div>
       </div>
     </div>
