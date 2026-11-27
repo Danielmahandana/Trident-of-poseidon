@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "id": "log-418",
+      "date": "2026-11-24",
+      "category": "Eval",
+      "runId": "RUN-418",
+      "title": "Poseidon-2.1 establishes new Pareto frontier on 312 held-out labour shocks",
+      "delta": "+0.11 log score",
+      "summary": "Post-training with strictly proper scoring rewards improved 12-month occupation demand calibration to 94.2% while cutting inference cost 38% vs. general frontier models.",
+      "details": "We evaluated four compute tiers (low, medium, high, max) against September–November 2026 realised vacancy and wage releases. Biggest gains appeared in industrial construction and grid-transition cohorts."
+    },
+    {
+      "id": "log-412",
+      "date": "2026-11-16",
+      "category": "Model",
+      "runId": "CKPT-2.1b",
+      "title": "Skill-graph attention heads now separate cyclical vs. structural task decay",
+      "delta": "-44% false positives",
+      "summary": "Added contrastive task-bundle pre-training over 18,400 occupational primitives, allowing the model to distinguish macro hiring pauses from permanent workflow automation.",
+      "details": "Ablation studies show removing certification-level edges degrades cross-sector migration forecasts by 14.3% on energy and healthcare benchmarks."
+    },
+    {
+      "id": "log-405",
+      "date": "2026-11-04",
+      "category": "Dataset",
+      "runId": "DATA-v4.2",
+      "title": "Ingested 2.3M deduplicated longitudinal postings with normalised wage bands",
+      "delta": "+2.3M records",
+      "summary": "Expanded coverage across Southern African and European regional labour portals with automated currency, NQF/EQF qualification, and contract-type normalisation.",
+      "details": "Strict temporal watermarking ensures zero leakage past the 2026-09-15 evaluation cutoff. Full schema diff published in internal lab registry."
+    },
+    {
+      "id": "log-398",
+      "date": "2026-10-22",
+      "category": "Field Note",
+      "runId": "NOTE-019",
+      "title": "Why raw job-title embeddings fail during rapid industrial transitions",
+      "delta": "Research Memo",
+      "summary": "Job titles lag underlying task composition by 9–18 months. Documenting how our hydrographic task-graph representation captures skill drift before titles rename.",
+      "details": "Includes three failure-mode case studies from early 2026 where title-only classifiers missed emerging substation and clinical-informatics roles."
+    }
+  ]
+}

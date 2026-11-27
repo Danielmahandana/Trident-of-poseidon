@@ -1,0 +1,42 @@
+{
+  "labName": "Labour Market Intelligence Lab",
+  "institution": "merSETA",
+  "projectCode": "TRIDENT OF POSEIDON",
+  "tagline": "Understanding the future of work.",
+  "subtitle": "We study how industries evolve, how skills change and how technological and economic forces reshape the labour market. Through research, data and computational modelling, we develop new ways to understand and anticipate the future of work.",
+  "releaseTag": "RESEARCH · MODELLING · FORECASTING",
+  "telemetry": [
+    {
+      "value": "94.2%",
+      "label": "Calibration on 12-month occupational outlook benchmarks",
+      "fill": 0.94
+    },
+    {
+      "value": "14.8M",
+      "label": "Longitudinal postings, skill signals & wage observations",
+      "fill": 0.82
+    },
+    {
+      "value": "312",
+      "label": "Held-out regional labour shock evaluations",
+      "fill": 0.76
+    }
+  ],
+  "pillars": [
+    {
+      "code": "01 / NETWORKS",
+      "title": "The Skills Ecosystem",
+      "description": "Mapping how 18,400 occupational tasks and competencies branch, cluster, and recombine across South African manufacturing, engineering, and services."
+    },
+    {
+      "code": "02 / CONTOURS",
+      "title": "Forecasts & Outlooks",
+      "description": "Strictly proper scoring rules and multi-horizon projections that trace diverging occupational trajectories before they appear in census lag."
+    },
+    {
+      "code": "03 / OBSERVATIONS",
+      "title": "Evidence & Methods",
+      "description": "Open working papers, mechanistic model audits, and reproducible datasets turning raw labour market signals into institutional evidence."
+    }
+  ]
+}

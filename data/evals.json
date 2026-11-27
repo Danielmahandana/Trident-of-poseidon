@@ -1,0 +1,117 @@
+{
+  "suites": [
+    {
+      "id": "pareto-forecasting",
+      "navTitle": "Pareto-optimal labour forecasting",
+      "figureNumber": "Figure 1",
+      "title": "Mean log score vs. compute cost per regional forecast",
+      "caption": "Pareto-optimal labour demand forecasting with post-trained Poseidon-2.1. Mean log score (higher is better) against inference cost per forecast across 312 held-out occupation-region shocks after 15 September 2026, Poseidon-2.1's knowledge cutoff.",
+      "type": "pareto",
+      "xLabel": "Cost per forecast (USD) →",
+      "yLabel": "Mean log score →",
+      "xDomain": [0, 100],
+      "yDomain": [-1.4, -0.35],
+      "frontierPath": [
+        { "x": 12, "y": -0.78 },
+        { "x": 26, "y": -0.57 },
+        { "x": 45, "y": -0.47 },
+        { "x": 86, "y": -0.41 }
+      ],
+      "series": [
+        {
+          "id": "poseidon-21",
+          "name": "Poseidon-2.1 (Post-Train)",
+          "color": "#0A369D",
+          "highlight": true,
+          "points": [
+            { "x": 12, "y": -0.78, "effort": "low", "note": "8B distilled, 1-step horizon" },
+            { "x": 26, "y": -0.57, "effort": "medium", "note": "Skill-graph conditioning enabled" },
+            { "x": 45, "y": -0.47, "effort": "high", "note": "Full counterfactual rollout" },
+            { "x": 86, "y": -0.41, "effort": "max", "note": "Ensemble + macro prior" }
+          ]
+        },
+        {
+          "id": "poseidon-20",
+          "name": "Poseidon-2.0 Base",
+          "color": "#1B5E63",
+          "highlight": false,
+          "points": [
+            { "x": 10, "y": -0.89, "effort": "low", "note": "Pre-RL checkpoint" },
+            { "x": 29, "y": -0.68, "effort": "medium", "note": "Standard CoT" },
+            { "x": 58, "y": -0.54, "effort": "high", "note": "Extended context window" }
+          ]
+        },
+        {
+          "id": "frontier-gen",
+          "name": "Frontier-General-L",
+          "color": "#374151",
+          "highlight": false,
+          "points": [
+            { "x": 36, "y": -0.74, "effort": "low", "note": "Zero-shot labour prompt" },
+            { "x": 62, "y": -0.58, "effort": "medium", "note": "With RAG census tables" },
+            { "x": 88, "y": -0.48, "effort": "high", "note": "Deep search + synthesis" }
+          ]
+        },
+        {
+          "id": "macro-ar",
+          "name": "Macro-AR Baseline",
+          "color": "#D95D39",
+          "highlight": false,
+          "points": [
+            { "x": 6, "y": -1.24, "effort": "low", "note": "VAR(4) seasonal" },
+            { "x": 14, "y": -1.06, "effort": "medium", "note": "Dynamic factor model" },
+            { "x": 22, "y": -0.96, "effort": "high", "note": "Hierarchical Bayesian" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horizon-calibration",
+      "navTitle": "Temporal horizon calibration",
+      "figureNumber": "Figure 2",
+      "title": "Forecast calibration decay across 1 to 24 month horizons",
+      "caption": "Expected Calibration Error (ECE, lower is better) measured across quarterly labour-force survey releases. Poseidon-2.1 retains sub-4% calibration error out to 18 months by anchoring skill-transition priors.",
+      "type": "line",
+      "xLabel": "Forecast horizon (months) →",
+      "yLabel": "Calibration accuracy (%) →",
+      "xTicks": ["1m", "3m", "6m", "12m", "18m", "24m"],
+      "yDomain": [60, 100],
+      "series": [
+        {
+          "id": "poseidon-21",
+          "name": "Poseidon-2.1 (Post-Train)",
+          "color": "#0A369D",
+          "values": [97.4, 96.8, 95.6, 94.2, 91.8, 88.5]
+        },
+        {
+          "id": "poseidon-20",
+          "name": "Poseidon-2.0 Base",
+          "color": "#1B5E63",
+          "values": [95.1, 93.4, 90.8, 87.2, 83.0, 78.4]
+        },
+        {
+          "id": "macro-ar",
+          "name": "Macro-AR Baseline",
+          "color": "#D95D39",
+          "values": [93.2, 88.6, 82.1, 75.4, 69.8, 64.2]
+        }
+      ]
+    },
+    {
+      "id": "sector-precision",
+      "navTitle": "Sector skill-shift precision",
+      "figureNumber": "Figure 3",
+      "title": "Precision@10 on emerging task-bundle shifts by sector",
+      "caption": "Evaluation of emerging skill-cluster detection 6 months prior to formal occupational taxonomy updates. Bars compare Poseidon-2.1 against our v1.4 baseline.",
+      "type": "bars",
+      "metrics": [
+        { "sector": "Grid & Clean Energy", "current": 93.4, "baseline": 74.1, "delta": "+19.3" },
+        { "sector": "Clinical & Allied Health", "current": 91.2, "baseline": 79.8, "delta": "+11.4" },
+        { "sector": "Embedded & Robotics", "current": 89.7, "baseline": 71.5, "delta": "+18.2" },
+        { "sector": "Industrial Construction", "current": 86.5, "baseline": 68.0, "delta": "+18.5" },
+        { "sector": "Financial & Actuarial Ops", "current": 94.1, "baseline": 83.2, "delta": "+10.9" },
+        { "sector": "Maritime & Freight Logistics", "current": 88.0, "baseline": 66.4, "delta": "+21.6" }
+      ]
+    }
+  ]
+}
