@@ -1,10 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "export",
   /* config options here */
   experimental: {
     agentFeedback: true,
   },
+
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -16,5 +18,6 @@ const nextConfig: NextConfig = {
     },
   },
 };
+
 
 export default nextConfig;
