@@ -8,14 +8,20 @@ import provincialData from "@/web_data/02_provincial_comparison.json";
 import youthData from "@/web_data/03_youth_neet_trends.json";
 import educationData from "@/web_data/04_education_trends.json";
 import { Reveal } from "./Reveal";
+import {
+  RESEARCH_VIDEOS,
+  ResearchVideoSection,
+} from "./ResearchVideoSection";
 
 const TOC_ITEMS = [
   { id: "introduction", label: "Introduction" },
+  { id: "video_labour_dynamics", label: "Video: Labour Dynamics" },
   { id: "national_trajectory", label: "1. Structural Rise (2015–2024)" },
   { id: "provincial_inequality", label: "2. Provincial Disparities" },
   { id: "youth_neet_crisis", label: "3. Youth & NEET Exclusion" },
   { id: "education_premium", label: "4. Education Premium" },
   { id: "spatial_divide", label: "5. Spatial Divide" },
+  { id: "video_beneath_headline", label: "Video: Beneath the Headline" },
   { id: "citation", label: "Methodology & Citation" },
 ];
 
@@ -198,6 +204,11 @@ export function ResearchMonograph() {
                 </div>
               </div>
             </header>
+
+            <ResearchVideoSection
+              video={RESEARCH_VIDEOS.labourDynamics}
+              order="01"
+            />
 
             {/* Section 1: National Trajectory (40 Quarters with 95% CI) */}
             <section id="national_trajectory" className="scroll-mt-28 mb-20">
@@ -575,6 +586,11 @@ export function ResearchMonograph() {
                 </ul>
               </Reveal>
             </section>
+
+            <ResearchVideoSection
+              video={RESEARCH_VIDEOS.beneathHeadline}
+              order="02"
+            />
 
             {/* Methodology & Citation */}
             <section id="citation" className="scroll-mt-28 pt-8 border-t border-[#171717]/15">

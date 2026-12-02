@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import analysis from "@/web_data/research_analysis.json";
 import { ResearchMonograph } from "./ResearchMonograph";
-import { SkillsEcosystemMotif } from "./ScientificMotifs";
+import { HalftoneLandscapeIllustration } from "./ScientificMotifs";
 import { Reveal } from "./Reveal";
 
 const STUDIES = [
@@ -80,9 +80,11 @@ export function ResearchIndex() {
               </p>
             </header>
 
-            <div className="py-5 border-y border-[#171717]/12 mb-12">
-              <SkillsEcosystemMotif className="w-full h-36" />
-            </div>
+            <Reveal>
+              <div className="py-5 border-y border-[#171717]/12 mb-12">
+                <HalftoneLandscapeIllustration className="w-full h-44" />
+              </div>
+            </Reveal>
 
             <div className="divide-y divide-[#171717]/15 border-b border-[#171717]/15">
               {STUDIES.map((study) => (
@@ -120,6 +122,7 @@ export function ResearchIndex() {
                 </Reveal>
               ))}
             </div>
+
           </div>
         </div>
       </div>
