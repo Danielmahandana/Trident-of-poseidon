@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import type { User } from "@supabase/supabase-js";
 import nationalData from "@/web_data/01_national_trends.json";
 import {
@@ -400,15 +401,29 @@ export function ModelsAndForecasterSection() {
               Model Catalogue &amp; Bidirectional Forecaster
             </h2>
           </div>
-          {user && (
-            <button
-              type="button"
-              onClick={() => setShowUpload((v) => !v)}
-              className="font-mono text-xs uppercase tracking-wider text-[#171717] pb-1 border-b border-[#5E7361] hover:text-[#5E7361] cursor-pointer self-start md:self-auto"
+          <div className="flex flex-wrap items-center gap-5 self-start md:self-auto">
+            <Link
+              href="/forecasts"
+              className="font-mono text-xs uppercase tracking-wider text-[#5E7361] pb-1 border-b border-[#5E7361] hover:opacity-80"
             >
-              {showUpload ? "Cancel upload" : "+ Upload saved model"}
-            </button>
-          )}
+              SARIMA / SARIMAX Outlook (2026–2029) →
+            </Link>
+            <Link
+              href="/evals"
+              className="font-mono text-xs uppercase tracking-wider text-[#6E6D66] pb-1 border-b border-transparent hover:text-[#171717]"
+            >
+              Evaluations →
+            </Link>
+            {user && (
+              <button
+                type="button"
+                onClick={() => setShowUpload((v) => !v)}
+                className="font-mono text-xs uppercase tracking-wider text-[#171717] pb-1 border-b border-[#5E7361] hover:text-[#5E7361] cursor-pointer"
+              >
+                {showUpload ? "Cancel upload" : "+ Upload saved model"}
+              </button>
+            )}
+          </div>
         </div>
 
         {feedback && (

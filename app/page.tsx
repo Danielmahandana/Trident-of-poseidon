@@ -27,24 +27,36 @@ const DIRECTORY = [
   },
   {
     num: "03",
+    title: "Forecasts",
+    href: "/forecasts",
+    desc: "Live SARIMA, SARIMAX & Macro Ensemble projections through 2029 (anchored 2026Q2)",
+  },
+  {
+    num: "04",
     title: "Models",
     href: "/models",
     desc: "Saved forecasting models, evaluations and bidirectional projections",
   },
   {
-    num: "04",
+    num: "05",
+    title: "Evaluations",
+    href: "/evals",
+    desc: "Clean-CAPI out-of-sample RMSE benchmarks and QLFS survey noise floors",
+  },
+  {
+    num: "06",
     title: "Data",
     href: "/data",
     desc: "Source, definitions, statistical approach and Supabase dataset registry",
   },
   {
-    num: "05",
+    num: "07",
     title: "Playground",
     href: "/playground",
     desc: "Interactive forward forecasting and backward hindcasting instrument",
   },
   {
-    num: "06",
+    num: "08",
     title: "Methods",
     href: "/methods",
     desc: "Indicator definitions, estimation notes and caveats",
@@ -79,11 +91,17 @@ export default function Home() {
 
           <div className="flex flex-wrap items-center justify-center gap-8 mb-6">
             <Link
-              href="/research"
+              href="/forecasts"
               className="inline-flex items-center gap-2.5 text-[#F5F2EA] pb-1.5 border-b border-[#89978A] text-xs font-mono uppercase tracking-widest hover:text-[#89978A] transition-colors"
             >
-              Explore Research
+              Live Forecasts
               <ArchitecturalArrow className="w-3.5 h-3.5" />
+            </Link>
+            <Link
+              href="/research"
+              className="inline-flex items-center gap-2.5 text-[#F5F2EA]/85 pb-1.5 border-b border-[#F5F2EA]/35 text-xs font-mono uppercase tracking-widest hover:text-white hover:border-white transition-colors"
+            >
+              Explore Research
             </Link>
             <Link
               href="/data"
@@ -171,7 +189,7 @@ export default function Home() {
           <Reveal delay={160}>
             <div className="mt-24 pt-14 border-t border-[#171717]/15">
               <p className="font-mono text-xs tracking-[0.18em] uppercase text-[#6E6D66] mb-8">
-                LAB DIRECTORY · 01 — 06
+                LAB DIRECTORY · 01 — 08
               </p>
               <div className="divide-y divide-[#171717]/10 border-y border-[#171717]/10">
                 {DIRECTORY.map((item) => (

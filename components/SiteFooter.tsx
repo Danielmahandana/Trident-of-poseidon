@@ -49,7 +49,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/forecasts" className="hover:text-white transition-colors">
-                  Forecasts · forthcoming
+                  03 · Forecasts (2026–2029)
                 </Link>
               </li>
             </ul>
@@ -61,17 +61,22 @@ export function SiteFooter() {
             <ul className="space-y-2.5 text-[#F5F2EA]/75">
               <li>
                 <Link href="/models" className="hover:text-white transition-colors">
-                  03 · Models
+                  04 · Models
+                </Link>
+              </li>
+              <li>
+                <Link href="/evals" className="hover:text-white transition-colors">
+                  05 · Evaluations
                 </Link>
               </li>
               <li>
                 <Link href="/data" className="hover:text-white transition-colors">
-                  04 · Data
+                  06 · Data
                 </Link>
               </li>
               <li>
                 <Link href="/playground" className="hover:text-white transition-colors">
-                  Interactive tools · forthcoming
+                  07 · Playground
                 </Link>
               </li>
             </ul>

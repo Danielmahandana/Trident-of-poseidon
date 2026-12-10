@@ -1,16 +1,12 @@
 import React from "react";
-import { NotPublished } from "@/components/NotPublished";
+import { EvalsWorkbench } from "@/components/EvalsWorkbench";
 
 export const metadata = {
   title: "Evaluations — Labour Market Intelligence Lab",
-  description: "No model evaluations have been published by the lab yet.",
+  description:
+    "Out-of-sample rolling-origin cross-validation benchmarks and Stats SA QLFS survey noise floors.",
 };
 
 export default function EvalsPage() {
-  return (
-    <NotPublished
-      section="Evaluations"
-      title="No model evaluations have been published yet."
-    />
-  );
+  return <EvalsWorkbench />;
 }

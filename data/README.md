@@ -11,7 +11,8 @@ Market Dynamics in South Africa (LMDSA) and Quarterly Labour Force Survey
   publication's charts.
 - **`lab-config.json`** — Site identity and homepage figures drawn from the
   published analysis.
-
-The model evaluation, behaviour, and progress examples previously stored in
-this directory were illustrative placeholders and have been removed from the
-site.
+- **`forecast-bundle.json`** — Compact modelling bundle extracted from
+  `Wits-merSETA-DarkroomProject/redesigned-goggles` (`modelling_dataset_prepared.csv`,
+  Clean-CAPI `candidate_models_predictions.csv`, `candidate_models_summary.csv`,
+  `survey_noise_floors.csv`, and 2026Q2/2026Q3 SARB/BER/PMI macro reference anchors)
+  for the client-side SARIMA/SARIMAX/Ensemble engine in `lib/forecast-engine.ts`.
