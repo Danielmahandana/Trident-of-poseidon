@@ -9,6 +9,8 @@ import {
   ResearchInstrumentMotif,
 } from "@/components/ScientificMotifs";
 import { Reveal } from "@/components/Reveal";
+import { EnvironmentsDatasetsSection } from "@/components/EnvironmentsDatasetsSection";
+import { ModelsAndForecasterSection } from "@/components/ModelsAndForecasterSection";
 
 const DIRECTORY = [
   {
@@ -25,12 +27,24 @@ const DIRECTORY = [
   },
   {
     num: "03",
-    title: "Data",
-    href: "/data",
-    desc: "Source, definitions, statistical approach and data limitations",
+    title: "Models",
+    href: "/models",
+    desc: "Saved forecasting models, evaluations and bidirectional projections",
   },
   {
     num: "04",
+    title: "Data",
+    href: "/data",
+    desc: "Source, definitions, statistical approach and Supabase dataset registry",
+  },
+  {
+    num: "05",
+    title: "Playground",
+    href: "/playground",
+    desc: "Interactive forward forecasting and backward hindcasting instrument",
+  },
+  {
+    num: "06",
     title: "Methods",
     href: "/methods",
     desc: "Indicator definitions, estimation notes and caveats",
@@ -157,7 +171,7 @@ export default function Home() {
           <Reveal delay={160}>
             <div className="mt-24 pt-14 border-t border-[#171717]/15">
               <p className="font-mono text-xs tracking-[0.18em] uppercase text-[#6E6D66] mb-8">
-                LAB DIRECTORY · 01 — 04
+                LAB DIRECTORY · 01 — 06
               </p>
               <div className="divide-y divide-[#171717]/10 border-y border-[#171717]/10">
                 {DIRECTORY.map((item) => (
@@ -185,6 +199,12 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
+
+      {/* Environments & Supabase Dataset Upload Registry */}
+      <EnvironmentsDatasetsSection />
+
+      {/* Saved Models & Forward/Backward Forecaster */}
+      <ModelsAndForecasterSection />
     </div>
   );
 }

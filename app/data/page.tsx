@@ -3,6 +3,7 @@ import Link from "next/link";
 import dataIndex from "@/web_data/index.json";
 import analysis from "@/web_data/research_analysis.json";
 import { ResearchInstrumentMotif } from "@/components/ScientificMotifs";
+import { EnvironmentsDatasetsSection } from "@/components/EnvironmentsDatasetsSection";
 
 export const metadata = {
   title: "04 Data — Labour Market Intelligence Lab",
@@ -102,6 +103,7 @@ export default function DataPage() {
           </article>
         </div>
       </div>
+      <EnvironmentsDatasetsSection />
     </div>
   );
 }

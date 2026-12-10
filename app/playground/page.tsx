@@ -1,17 +1,16 @@
 import React from "react";
-import { NotPublished } from "@/components/NotPublished";
+import { ModelsAndForecasterSection } from "@/components/ModelsAndForecasterSection";
 
 export const metadata = {
-  title: "Playground — Labour Market Intelligence Lab",
+  title: "Playground — Forward & Backward Forecaster",
   description:
-    "No interactive labour-market forecasting tools have been published by the lab yet.",
+    "Interactive forward forecasting and backward hindcasting instrument powered by saved models in Supabase.",
 };
 
 export default function PlaygroundPage() {
   return (
-    <NotPublished
-      section="Interactive tools"
-      title="No forecasting playground has been published yet."
-    />
+    <div className="bg-[#F5F2EA] pt-20">
+      <ModelsAndForecasterSection />
+    </div>
   );
 }

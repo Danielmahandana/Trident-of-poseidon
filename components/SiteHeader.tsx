@@ -9,7 +9,9 @@ import { TridentMark } from "./TridentMark";
 const NAV_ITEMS = [
   { href: "/research", label: "Research" },
   { href: "/publications", label: "Publications" },
+  { href: "/models", label: "Models" },
   { href: "/data", label: "Data" },
+  { href: "/playground", label: "Playground" },
   { href: "/methods", label: "Methods" },
 ];
 

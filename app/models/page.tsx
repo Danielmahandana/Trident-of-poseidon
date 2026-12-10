@@ -1,16 +1,16 @@
 import React from "react";
-import { NotPublished } from "@/components/NotPublished";
+import { ModelsAndForecasterSection } from "@/components/ModelsAndForecasterSection";
 
 export const metadata = {
-  title: "Models — Labour Market Intelligence Lab",
-  description: "No labour-market models have been published by the lab yet.",
+  title: "Models & Forecaster — Labour Market Intelligence Lab",
+  description:
+    "Upload saved models to Supabase and run forward and backward labour market forecasts.",
 };
 
 export default function ModelsPage() {
   return (
-    <NotPublished
-      section="Models"
-      title="No labour-market models have been published yet."
-    />
+    <div className="bg-[#F5F2EA] pt-20">
+      <ModelsAndForecasterSection />
+    </div>
   );
 }
