@@ -223,7 +223,7 @@ export function EvalsWorkbench() {
                     {nr.n_quarters}
                   </td>
                   <td className="py-2.5 px-3 text-right font-mono text-[#6E6D66]">
-                    {Number(nr.avg_n_obs).toLocaleString()}
+                    {Number(nr.avg_n_obs).toLocaleString("en-US")}
                   </td>
                   <td className="py-2.5 px-3 text-right font-mono">
                     {Number(nr.mean_se).toFixed(4)}

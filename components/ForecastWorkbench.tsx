@@ -2,6 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
+import { OccupationForecastPanel } from "@/components/OccupationForecastPanel";
 import {
   getForecastEngine,
   type MacroInputs,
@@ -57,6 +58,7 @@ export function ForecastWorkbench() {
   const [tableView, setTableView] = useState<"quarterly" | "annual" | "models">(
     "quarterly"
   );
+  const [activeTab, setActiveTab] = useState<"macro" | "occupations">("macro");
   const [activePreset, setActivePreset] = useState<string>("live");
   const [inputs, setInputs] = useState<MacroInputs>(() => ({
     ...livePreset.values,
@@ -468,6 +470,46 @@ export function ForecastWorkbench() {
           </div>
         </header>
 
+        {/* Sub-Navigation: Macro Outlook vs Occupations, Salary & AI Risk */}
+        <div
+          className="flex flex-wrap gap-8 pt-6 pb-2 border-b border-[#171717]/12"
+          role="tablist"
+          aria-label="Forecast Views"
+        >
+          <button
+            type="button"
+            onClick={() => setActiveTab("macro")}
+            className={`pb-2.5 text-xs font-mono uppercase tracking-wider cursor-pointer border-b-2 -mb-px transition-colors ${
+              activeTab === "macro"
+                ? "border-[#5E7361] text-[#171717] font-medium"
+                : "border-transparent text-[#6E6D66] hover:text-[#171717]"
+            }`}
+          >
+            01 · Macro Outlook (2026–2029)
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab("occupations")}
+            className={`pb-2.5 text-xs font-mono uppercase tracking-wider cursor-pointer border-b-2 -mb-px transition-colors ${
+              activeTab === "occupations"
+                ? "border-[#5E7361] text-[#171717] font-medium"
+                : "border-transparent text-[#6E6D66] hover:text-[#171717]"
+            }`}
+          >
+            02 · Occupations, Salary &amp; AI Risk (2016–2029)
+          </button>
+        </div>
+
+        {activeTab === "occupations" ? (
+          <OccupationForecastPanel
+            exclude2020={exclude2020}
+            horizonQuarters={horizonQuarters}
+            pathMode={pathMode}
+            modelChoice={modelChoice}
+            macroInputs={inputs}
+          />
+        ) : (
+          <>
         {/* Plain-English Summary Strip */}
         <div
           className="py-6 border-b border-[#171717]/12 flex flex-col md:flex-row md:items-baseline justify-between gap-4"
@@ -503,8 +545,8 @@ export function ForecastWorkbench() {
             <strong>{humanPeriod(focusEmp.period)}</strong> (
             <strong>
               {focusEmp.jobs_vs_base_nsa_k >= 0
-                ? `+${Math.round(focusEmp.jobs_vs_base_nsa_k).toLocaleString()}k`
-                : `${Math.round(focusEmp.jobs_vs_base_nsa_k).toLocaleString()}k`}
+                ? `+${Math.round(focusEmp.jobs_vs_base_nsa_k).toLocaleString("en-US")}k`
+                : `${Math.round(focusEmp.jobs_vs_base_nsa_k).toLocaleString("en-US")}k`}
             </strong>{" "}
             jobs vs Q2 2026).
             {simulation.model_choice === "sarimax" &&
@@ -513,8 +555,8 @@ export function ForecastWorkbench() {
                   {" "}
                   Scenario impact:{" "}
                   {empDiffVsSarima > 0
-                    ? `+${empDiffVsSarima.toLocaleString()}k more`
-                    : `${Math.abs(empDiffVsSarima).toLocaleString()}k fewer`}{" "}
+                    ? `+${empDiffVsSarima.toLocaleString("en-US")}k more`
+                    : `${Math.abs(empDiffVsSarima).toLocaleString("en-US")}k fewer`}{" "}
                   jobs by {humanPeriod(endOff.period)} vs pure SARIMA.
                 </em>
               )}
@@ -720,7 +762,10 @@ export function ForecastWorkbench() {
                 <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6E6D66]">
                   MACRO SCENARIO INPUTS
                 </p>
-                <span className="font-mono text-[10px] text-[#6E6D66]">
+                <span
+                  className="font-mono text-[10px] text-[#6E6D66]"
+                  suppressHydrationWarning
+                >
                   {simulation.latency_ms.toFixed(1)} ms
                 </span>
               </div>
@@ -1020,7 +1065,7 @@ export function ForecastWorkbench() {
                         ? `${activeHoverPt.nsa.toFixed(2)}%`
                         : `${formatMillions(activeHoverPt.nsa)} (${Math.round(
                             activeHoverPt.nsa
-                          ).toLocaleString()}k)`}
+                          ).toLocaleString("en-US")}k)`}
                     </strong>
                   </span>
                   <span className="text-[#6E6D66]">
@@ -1154,7 +1199,7 @@ export function ForecastWorkbench() {
                             <td className="py-2.5 px-3 text-right font-mono">
                               {formatMillions(emp.pred_nsa)}{" "}
                               <span className="text-[#6E6D66]">
-                                ({Math.round(emp.pred_nsa).toLocaleString()}k)
+                                ({Math.round(emp.pred_nsa).toLocaleString("en-US")}k)
                               </span>
                             </td>
                             <td className="py-2.5 pl-3 text-right font-mono">
@@ -1284,6 +1329,8 @@ export function ForecastWorkbench() {
             </div>
           </div>
         </div>
+          </>
+        )}
       </div>
     </section>
   );

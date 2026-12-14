@@ -16,3 +16,6 @@ Market Dynamics in South Africa (LMDSA) and Quarterly Labour Force Survey
   Clean-CAPI `candidate_models_predictions.csv`, `candidate_models_summary.csv`,
   `survey_noise_floors.csv`, and 2026Q2/2026Q3 SARB/BER/PMI macro reference anchors)
   for the client-side SARIMA/SARIMAX/Ensemble engine in `lib/forecast-engine.ts`.
+- **`occupation-bundle.json`** — Quarterly occupation aggregates (2016Q1–2026Q3)
+  across 10 SASCO major groups and top 40 SASCO-4 roles for occupation-level
+  demand, salary, and ILO AI-exposure projections in `lib/occupation-engine.ts`.
